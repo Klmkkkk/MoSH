@@ -48,14 +48,14 @@ pip install -r requirements.txt
     ├── run_a2_eff_pareto.py                      # Suite 4: FLOPs, prefill/training latency & 16K Pareto frontier
     ├── run_long_lm_mosh_sdpa.py                  # 4K T4 FP16 main & ablation scripts (enwik8 / text8)
     ├── run_long_lm_mosh_chunk_skip.py            # Causal block-level true-skip prototype
-    ├── profile_chunk_skip2.py                    # PyTorch CUDA operator profiler for chunk_skip
+    ├── profile_chunk_skip.py                    # PyTorch CUDA operator profiler for chunk_skip
     ├── bench_sparse_efficiency_v3_flex.py        # FlexAttention vs chunk_sdpa latency benchmark
     ├── run_task1_mosh_gpu.py                     # Suite 5a: seq32 associative recall main benchmark
     ├── diag_seq32_routing.py                     # Suite 5a: per-token routing & attention mass diagnostics
     ├── run_seq32_static_role_control.py          # Suite 5a: Stage 1 static-role / positional controls
     ├── run_seq32_route_disentangle_v2.py         # Suite 5a: Stage 2 parameter-matched disentanglement
-    ├── gemini-code-mixed.py                      # Suite 5b: 16K RoPE multi-mode benchmark (TXT/PER/RET)
-    ├── gemini-code-test.patched.py               # Suite 5b: training-free router-only causal interventions
+    ├── run_multimode_16k.py                      # Suite 5b: 16K RoPE multi-mode benchmark (TXT/PER/RET)
+    ├── run_multimode_causal_patch.py               # Suite 5b: training-free router-only causal interventions
     └── run_multimode_b2_ret_calib_v2.py          # Suite 5b: calibrated episodic recall benchmark
 ```
 
@@ -142,8 +142,8 @@ python run_seq32_static_role_control.py
 python run_seq32_route_disentangle_v2.py
 
 # 16K RoPE multi-mode benchmark, causal interventions, and calibrated episodic recall
-python gemini-code-mixed.py
-python gemini-code-test.patched.py --model_script gemini-code-mixed.py
+python run_multimode_16k.py
+python run_multimode_causal_patch.py --model_script run_multimode_16k.py
 python run_multimode_b2_ret_calib_v2.py
 ```
 
