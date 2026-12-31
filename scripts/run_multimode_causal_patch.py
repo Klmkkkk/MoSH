@@ -21,7 +21,7 @@ MoSH 16K 多模式混合实验：选头热图绘制 + 免训练跨模式路由�
 
   # 全套运行（画图 + 对 s0/s1 两个 MoSH_full 权重做因果干预）：
   python analyze_multimode_causal.py \
-      --model_script C:\Users\chuny\Desktop\gemini-code-mixed.py \
+      --model_script scripts/run_multimode_16k.py \
       --json_path results_multimode_details.json \
       --ckpts checkpoints/ckpt_MoSH_full_s0_N16384.pt checkpoints/ckpt_MoSH_full_s1_N16384.pt \
       --dataset enwik8 --data_dir data --eval_batches 6 --batch_size 4 \
@@ -493,7 +493,7 @@ def plot_causal_summary(summary_rows: List[Dict], out_dir: str, lang: str = "zh"
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--json_path", type=str, default=None, help="results_multimode_details.json 路径（用于画热图与逐层 CMI）")
-    parser.add_argument("--model_script", type=str, default=None, help="gemini-code-mixed.py 路径（跑因果干预时必填）")
+    parser.add_argument("--model_script", type=str, default=None, help="run_multimode_16k.py 路径（跑因果干预时必填）")
     parser.add_argument("--ckpts", type=str, nargs="+", default=None, help="MoSH_full checkpoint 路径列表")
     parser.add_argument("--dataset", type=str, default="enwik8", choices=["enwik8", "text8", "synthetic_demo"])
     parser.add_argument("--data_dir", type=str, default="data")
@@ -515,7 +515,7 @@ def main():
 
     if args.ckpts:
         if not args.model_script:
-            raise ValueError("运行因果干预必须通过 --model_script 指定 gemini-code-mixed.py 路径！")
+            raise ValueError("运行因果干预必须通过 --model_script 指定 run_multimode_16k.py 路径！")
         device = torch.device("cuda" if torch.cuda.is_available() else "cpu")
         mod = load_module_from_path(args.model_script)
         _, val_arr, _ = mod.prepare_byte_corpus(args.dataset, args.data_dir, args.data_path)
