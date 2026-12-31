@@ -1,0 +1,356 @@
+[
+  {
+    "variant": "Longformer_ar",
+    "dataset": "enwik8",
+    "seq_len": 4096,
+    "pos_type": "learned",
+    "seed": 0,
+    "steps": 3000,
+    "top_k": 8,
+    "route_scale": 8.0,
+    "params_M": 3.219,
+    "val_bpc": 1.7334,
+    "test_bpc": 1.6949,
+    "ms_per_step": 112.36,
+    "tokens_per_sec": 583253.4,
+    "peak_mem_MB": 1533.2,
+    "ckpt_path": "/content/mosh_a1_a2/a4_4k_out/checkpoints/ckpt_Longformer_ar_s0_N4096_learned.pt",
+    "val_curve": [
+      {
+        "step": 300,
+        "val_bpc": 3.4039
+      },
+      {
+        "step": 600,
+        "val_bpc": 2.8326
+      },
+      {
+        "step": 900,
+        "val_bpc": 2.2452
+      },
+      {
+        "step": 1200,
+        "val_bpc": 2.0297
+      },
+      {
+        "step": 1500,
+        "val_bpc": 1.9077
+      },
+      {
+        "step": 1800,
+        "val_bpc": 1.8381
+      },
+      {
+        "step": 2100,
+        "val_bpc": 1.7954
+      },
+      {
+        "step": 2400,
+        "val_bpc": 1.7623
+      },
+      {
+        "step": 2700,
+        "val_bpc": 1.7415
+      },
+      {
+        "step": 3000,
+        "val_bpc": 1.7284
+      }
+    ]
+  },
+  {
+    "variant": "Longformer_ar",
+    "dataset": "enwik8",
+    "seq_len": 4096,
+    "pos_type": "learned",
+    "seed": 1,
+    "steps": 3000,
+    "top_k": 8,
+    "route_scale": 8.0,
+    "params_M": 3.219,
+    "val_bpc": 1.7554,
+    "test_bpc": 1.7181,
+    "ms_per_step": 113.56,
+    "tokens_per_sec": 577126.3,
+    "peak_mem_MB": 1534.7,
+    "ckpt_path": "/content/mosh_a1_a2/a4_4k_out/checkpoints/ckpt_Longformer_ar_s1_N4096_learned.pt",
+    "val_curve": [
+      {
+        "step": 300,
+        "val_bpc": 3.4108
+      },
+      {
+        "step": 600,
+        "val_bpc": 2.7738
+      },
+      {
+        "step": 900,
+        "val_bpc": 2.2295
+      },
+      {
+        "step": 1200,
+        "val_bpc": 2.0324
+      },
+      {
+        "step": 1500,
+        "val_bpc": 1.921
+      },
+      {
+        "step": 1800,
+        "val_bpc": 1.8557
+      },
+      {
+        "step": 2100,
+        "val_bpc": 1.804
+      },
+      {
+        "step": 2400,
+        "val_bpc": 1.7704
+      },
+      {
+        "step": 2700,
+        "val_bpc": 1.7523
+      },
+      {
+        "step": 3000,
+        "val_bpc": 1.7412
+      }
+    ]
+  },
+  {
+    "variant": "Longformer_ar",
+    "dataset": "enwik8",
+    "seq_len": 4096,
+    "pos_type": "learned",
+    "seed": 2,
+    "steps": 3000,
+    "top_k": 8,
+    "route_scale": 8.0,
+    "params_M": 3.219,
+    "val_bpc": 1.7347,
+    "test_bpc": 1.694,
+    "ms_per_step": 113.64,
+    "tokens_per_sec": 576723.4,
+    "peak_mem_MB": 1534.7,
+    "ckpt_path": "/content/mosh_a1_a2/a4_4k_out/checkpoints/ckpt_Longformer_ar_s2_N4096_learned.pt",
+    "val_curve": [
+      {
+        "step": 300,
+        "val_bpc": 3.4143
+      },
+      {
+        "step": 600,
+        "val_bpc": 2.9265
+      },
+      {
+        "step": 900,
+        "val_bpc": 2.263
+      },
+      {
+        "step": 1200,
+        "val_bpc": 2.0209
+      },
+      {
+        "step": 1500,
+        "val_bpc": 1.9123
+      },
+      {
+        "step": 1800,
+        "val_bpc": 1.8363
+      },
+      {
+        "step": 2100,
+        "val_bpc": 1.796
+      },
+      {
+        "step": 2400,
+        "val_bpc": 1.7588
+      },
+      {
+        "step": 2700,
+        "val_bpc": 1.737
+      },
+      {
+        "step": 3000,
+        "val_bpc": 1.7245
+      }
+    ]
+  },
+  {
+    "variant": "Longformer_fixed",
+    "dataset": "enwik8",
+    "seq_len": 4096,
+    "pos_type": "learned",
+    "seed": 0,
+    "steps": 3000,
+    "top_k": 8,
+    "route_scale": 8.0,
+    "params_M": 3.219,
+    "val_bpc": 1.8227,
+    "test_bpc": 1.7935,
+    "ms_per_step": 112.88,
+    "tokens_per_sec": 580587.1,
+    "peak_mem_MB": 1519.7,
+    "ckpt_path": "/content/mosh_a1_a2/a4_4k_out/checkpoints/ckpt_Longformer_fixed_s0_N4096_learned.pt",
+    "val_curve": [
+      {
+        "step": 300,
+        "val_bpc": 3.5331
+      },
+      {
+        "step": 600,
+        "val_bpc": 3.3833
+      },
+      {
+        "step": 900,
+        "val_bpc": 2.5912
+      },
+      {
+        "step": 1200,
+        "val_bpc": 2.2018
+      },
+      {
+        "step": 1500,
+        "val_bpc": 2.007
+      },
+      {
+        "step": 1800,
+        "val_bpc": 1.9241
+      },
+      {
+        "step": 2100,
+        "val_bpc": 1.8707
+      },
+      {
+        "step": 2400,
+        "val_bpc": 1.8349
+      },
+      {
+        "step": 2700,
+        "val_bpc": 1.8094
+      },
+      {
+        "step": 3000,
+        "val_bpc": 1.7948
+      }
+    ]
+  },
+  {
+    "variant": "Longformer_fixed",
+    "dataset": "enwik8",
+    "seq_len": 4096,
+    "pos_type": "learned",
+    "seed": 1,
+    "steps": 3000,
+    "top_k": 8,
+    "route_scale": 8.0,
+    "params_M": 3.219,
+    "val_bpc": 1.8126,
+    "test_bpc": 1.7817,
+    "ms_per_step": 112.85,
+    "tokens_per_sec": 580748.9,
+    "peak_mem_MB": 1519.7,
+    "ckpt_path": "/content/mosh_a1_a2/a4_4k_out/checkpoints/ckpt_Longformer_fixed_s1_N4096_learned.pt",
+    "val_curve": [
+      {
+        "step": 300,
+        "val_bpc": 3.5389
+      },
+      {
+        "step": 600,
+        "val_bpc": 3.3938
+      },
+      {
+        "step": 900,
+        "val_bpc": 2.5563
+      },
+      {
+        "step": 1200,
+        "val_bpc": 2.1839
+      },
+      {
+        "step": 1500,
+        "val_bpc": 2.0115
+      },
+      {
+        "step": 1800,
+        "val_bpc": 1.9189
+      },
+      {
+        "step": 2100,
+        "val_bpc": 1.8557
+      },
+      {
+        "step": 2400,
+        "val_bpc": 1.8207
+      },
+      {
+        "step": 2700,
+        "val_bpc": 1.7991
+      },
+      {
+        "step": 3000,
+        "val_bpc": 1.7876
+      }
+    ]
+  },
+  {
+    "variant": "Longformer_fixed",
+    "dataset": "enwik8",
+    "seq_len": 4096,
+    "pos_type": "learned",
+    "seed": 2,
+    "steps": 3000,
+    "top_k": 8,
+    "route_scale": 8.0,
+    "params_M": 3.219,
+    "val_bpc": 1.8288,
+    "test_bpc": 1.7989,
+    "ms_per_step": 112.87,
+    "tokens_per_sec": 580643.4,
+    "peak_mem_MB": 1519.7,
+    "ckpt_path": "/content/mosh_a1_a2/a4_4k_out/checkpoints/ckpt_Longformer_fixed_s2_N4096_learned.pt",
+    "val_curve": [
+      {
+        "step": 300,
+        "val_bpc": 3.5317
+      },
+      {
+        "step": 600,
+        "val_bpc": 3.405
+      },
+      {
+        "step": 900,
+        "val_bpc": 2.6613
+      },
+      {
+        "step": 1200,
+        "val_bpc": 2.2402
+      },
+      {
+        "step": 1500,
+        "val_bpc": 2.0327
+      },
+      {
+        "step": 1800,
+        "val_bpc": 1.9324
+      },
+      {
+        "step": 2100,
+        "val_bpc": 1.8847
+      },
+      {
+        "step": 2400,
+        "val_bpc": 1.841
+      },
+      {
+        "step": 2700,
+        "val_bpc": 1.8162
+      },
+      {
+        "step": 3000,
+        "val_bpc": 1.8006
+      }
+    ]
+  }
+]

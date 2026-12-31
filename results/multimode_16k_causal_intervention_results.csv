@@ -1,0 +1,15 @@
+ckpt,seed,seq_len,patch_alpha,intervention,val_balanced_loss,delta_bal_loss,val_txt_bpc,delta_txt_bpc,val_per_acc,delta_per_acc,val_ret_acc,delta_ret_acc
+ckpt_MoSH_full_s0_N16384.pt,0,16384,False,clean,1.0798,0.0,1.84,0.0,100.0,0.0,27.33,0.0
+ckpt_MoSH_full_s0_N16384.pt,0,16384,False,within_mode_mean,1.4006,0.3208,3.1922,1.3522,99.66,-0.34,26.96,-0.37
+ckpt_MoSH_full_s0_N16384.pt,0,16384,False,patch_TXT<-PER,1.9901,0.9103,5.7807,3.9407,100.0,0.0,27.52,0.19
+ckpt_MoSH_full_s0_N16384.pt,0,16384,False,patch_PER<-TXT,2.991,1.9112,1.8406,0.0006,2.75,-97.25,27.18,-0.15
+ckpt_MoSH_full_s0_N16384.pt,0,16384,False,patch_RET<-TXT,1.4002,0.3204,1.8401,0.0001,100.0,0.0,10.85,-16.48
+ckpt_MoSH_full_s0_N16384.pt,0,16384,False,same_pos_roll,3.4706,2.3908,4.47,2.63,38.39,-61.61,6.73,-20.6
+ckpt_MoSH_full_s0_N16384.pt,0,16384,False,random_logits,3.7223,2.6425,6.0188,4.1788,23.4,-76.6,16.63,-10.7
+ckpt_MoSH_full_s1_N16384.pt,1,16384,False,clean,1.0918,0.0,1.8405,0.0,100.0,0.0,26.35,0.0
+ckpt_MoSH_full_s1_N16384.pt,1,16384,False,within_mode_mean,1.2743,0.1825,2.6145,0.774,99.91,-0.09,26.26,-0.09
+ckpt_MoSH_full_s1_N16384.pt,1,16384,False,patch_TXT<-PER,3.2186,2.1268,11.0485,9.208,100.0,0.0,26.43,0.08
+ckpt_MoSH_full_s1_N16384.pt,1,16384,False,patch_PER<-TXT,3.0835,1.9917,1.8425,0.002,1.43,-98.57,25.81,-0.54
+ckpt_MoSH_full_s1_N16384.pt,1,16384,False,patch_RET<-TXT,1.3943,0.3025,1.8405,0.0,100.0,0.0,10.72,-15.63
+ckpt_MoSH_full_s1_N16384.pt,1,16384,False,same_pos_roll,4.7386,3.6468,6.6542,4.8137,38.17,-61.83,5.96,-20.39
+ckpt_MoSH_full_s1_N16384.pt,1,16384,False,random_logits,3.7979,2.7061,6.2106,4.3701,28.52,-71.48,13.3,-13.05

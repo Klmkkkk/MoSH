@@ -1,0 +1,74 @@
+语料加载完成: /content/data/enwik8 | train=90,000,000 | val=5,000,000 | test=5,000,000 bytes
+[Pareto Dense_L2_d256  | s=0] step  300/3000 | val_bpc=3.3389 | pure_train=131.0 ms/st (500,201 tok/s) | wall=39.7s
+[Pareto Dense_L2_d256  | s=0] step  600/3000 | val_bpc=2.6767 | pure_train=131.2 ms/st (499,499 tok/s) | wall=79.4s
+[Pareto Dense_L2_d256  | s=0] step  900/3000 | val_bpc=2.3902 | pure_train=131.6 ms/st (497,978 tok/s) | wall=119.5s
+[Pareto Dense_L2_d256  | s=0] step 1200/3000 | val_bpc=2.2559 | pure_train=132.1 ms/st (496,192 tok/s) | wall=159.9s
+[Pareto Dense_L2_d256  | s=0] step 1500/3000 | val_bpc=2.1452 | pure_train=132.5 ms/st (494,599 tok/s) | wall=200.5s
+[Pareto Dense_L2_d256  | s=0] step 1800/3000 | val_bpc=2.0363 | pure_train=132.9 ms/st (493,164 tok/s) | wall=241.3s
+[Pareto Dense_L2_d256  | s=0] step 2100/3000 | val_bpc=1.9564 | pure_train=133.2 ms/st (491,926 tok/s) | wall=282.3s
+[Pareto Dense_L2_d256  | s=0] step 2400/3000 | val_bpc=1.9085 | pure_train=133.5 ms/st (490,895 tok/s) | wall=323.3s
+[Pareto Dense_L2_d256  | s=0] step 2700/3000 | val_bpc=1.8854 | pure_train=133.8 ms/st (489,955 tok/s) | wall=364.4s
+[Pareto Dense_L2_d256  | s=0] step 3000/3000 | val_bpc=1.8709 | pure_train=134.0 ms/st (489,211 tok/s) | wall=405.5s
+==> DONE Dense_L2_d256 (s=0): Val=1.8503, Test=1.8361, PureTrain=134.0 ms/st, Prefill(B=1)=9.57 ms
+
+[Pareto Dense_L2_d256  | s=1] step  300/3000 | val_bpc=3.3403 | pure_train=135.2 ms/st (484,826 tok/s) | wall=40.9s
+[Pareto Dense_L2_d256  | s=1] step  600/3000 | val_bpc=2.6660 | pure_train=135.2 ms/st (484,649 tok/s) | wall=81.9s
+[Pareto Dense_L2_d256  | s=1] step  900/3000 | val_bpc=2.4043 | pure_train=135.3 ms/st (484,502 tok/s) | wall=122.8s
+[Pareto Dense_L2_d256  | s=1] step 1200/3000 | val_bpc=2.2605 | pure_train=135.3 ms/st (484,403 tok/s) | wall=163.8s
+[Pareto Dense_L2_d256  | s=1] step 1500/3000 | val_bpc=2.1762 | pure_train=135.3 ms/st (484,272 tok/s) | wall=204.8s
+[Pareto Dense_L2_d256  | s=1] step 1800/3000 | val_bpc=2.1154 | pure_train=135.3 ms/st (484,198 tok/s) | wall=245.8s
+[Pareto Dense_L2_d256  | s=1] step 2100/3000 | val_bpc=2.0780 | pure_train=135.4 ms/st (484,112 tok/s) | wall=286.8s
+[Pareto Dense_L2_d256  | s=1] step 2400/3000 | val_bpc=2.0463 | pure_train=135.4 ms/st (484,046 tok/s) | wall=327.8s
+[Pareto Dense_L2_d256  | s=1] step 2700/3000 | val_bpc=2.0253 | pure_train=135.4 ms/st (484,008 tok/s) | wall=368.8s
+[Pareto Dense_L2_d256  | s=1] step 3000/3000 | val_bpc=2.0110 | pure_train=135.4 ms/st (483,970 tok/s) | wall=409.9s
+==> DONE Dense_L2_d256 (s=1): Val=2.0016, Test=1.9785, PureTrain=135.4 ms/st, Prefill(B=1)=9.72 ms
+
+[Pareto Dense_L3_d256  | s=0] step  300/3000 | val_bpc=3.4003 | pure_train=199.2 ms/st (328,941 tok/s) | wall=60.3s
+[Pareto Dense_L3_d256  | s=0] step  600/3000 | val_bpc=2.7087 | pure_train=199.6 ms/st (328,373 tok/s) | wall=120.8s
+[Pareto Dense_L3_d256  | s=0] step  900/3000 | val_bpc=2.3969 | pure_train=199.7 ms/st (328,188 tok/s) | wall=181.3s
+[Pareto Dense_L3_d256  | s=0] step 1200/3000 | val_bpc=2.2312 | pure_train=199.8 ms/st (328,070 tok/s) | wall=241.8s
+[Pareto Dense_L3_d256  | s=0] step 1500/3000 | val_bpc=2.0604 | pure_train=199.8 ms/st (328,024 tok/s) | wall=302.3s
+[Pareto Dense_L3_d256  | s=0] step 1800/3000 | val_bpc=1.9422 | pure_train=199.8 ms/st (327,986 tok/s) | wall=362.8s
+[Pareto Dense_L3_d256  | s=0] step 2100/3000 | val_bpc=1.8683 | pure_train=199.8 ms/st (327,955 tok/s) | wall=423.3s
+[Pareto Dense_L3_d256  | s=0] step 2400/3000 | val_bpc=1.8216 | pure_train=199.8 ms/st (327,935 tok/s) | wall=483.9s
+[Pareto Dense_L3_d256  | s=0] step 2700/3000 | val_bpc=1.7954 | pure_train=199.9 ms/st (327,916 tok/s) | wall=544.4s
+[Pareto Dense_L3_d256  | s=0] step 3000/3000 | val_bpc=1.7786 | pure_train=199.9 ms/st (327,908 tok/s) | wall=604.9s
+==> DONE Dense_L3_d256 (s=0): Val=1.7528, Test=1.7370, PureTrain=199.9 ms/st, Prefill(B=1)=14.54 ms
+
+[Pareto Dense_L3_d256  | s=1] step  300/3000 | val_bpc=3.3538 | pure_train=199.4 ms/st (328,584 tok/s) | wall=60.4s
+[Pareto Dense_L3_d256  | s=1] step  600/3000 | val_bpc=2.7447 | pure_train=199.7 ms/st (328,206 tok/s) | wall=120.9s
+[Pareto Dense_L3_d256  | s=1] step  900/3000 | val_bpc=2.4213 | pure_train=199.8 ms/st (328,081 tok/s) | wall=181.4s
+[Pareto Dense_L3_d256  | s=1] step 1200/3000 | val_bpc=2.2383 | pure_train=199.8 ms/st (328,019 tok/s) | wall=241.9s
+[Pareto Dense_L3_d256  | s=1] step 1500/3000 | val_bpc=2.1234 | pure_train=199.8 ms/st (327,975 tok/s) | wall=302.4s
+[Pareto Dense_L3_d256  | s=1] step 1800/3000 | val_bpc=2.0286 | pure_train=199.8 ms/st (327,939 tok/s) | wall=362.9s
+[Pareto Dense_L3_d256  | s=1] step 2100/3000 | val_bpc=1.9580 | pure_train=199.9 ms/st (327,918 tok/s) | wall=423.4s
+[Pareto Dense_L3_d256  | s=1] step 2400/3000 | val_bpc=1.9013 | pure_train=199.9 ms/st (327,893 tok/s) | wall=483.9s
+[Pareto Dense_L3_d256  | s=1] step 2700/3000 | val_bpc=1.8698 | pure_train=199.9 ms/st (327,874 tok/s) | wall=544.4s
+[Pareto Dense_L3_d256  | s=1] step 3000/3000 | val_bpc=1.8483 | pure_train=199.9 ms/st (327,859 tok/s) | wall=605.0s
+==> DONE Dense_L3_d256 (s=1): Val=1.8195, Test=1.8005, PureTrain=199.9 ms/st, Prefill(B=1)=14.37 ms
+
+[Pareto Dense_L4_d192  | s=0] step  300/3000 | val_bpc=3.5635 | pure_train=195.2 ms/st (335,683 tok/s) | wall=59.1s
+[Pareto Dense_L4_d192  | s=0] step  600/3000 | val_bpc=2.9054 | pure_train=195.6 ms/st (335,048 tok/s) | wall=118.4s
+[Pareto Dense_L4_d192  | s=0] step  900/3000 | val_bpc=2.5530 | pure_train=195.7 ms/st (334,893 tok/s) | wall=177.7s
+[Pareto Dense_L4_d192  | s=0] step 1200/3000 | val_bpc=2.3537 | pure_train=195.8 ms/st (334,786 tok/s) | wall=237.0s
+[Pareto Dense_L4_d192  | s=0] step 1500/3000 | val_bpc=2.2174 | pure_train=195.8 ms/st (334,722 tok/s) | wall=296.3s
+[Pareto Dense_L4_d192  | s=0] step 1800/3000 | val_bpc=2.1412 | pure_train=195.8 ms/st (334,711 tok/s) | wall=355.5s
+[Pareto Dense_L4_d192  | s=0] step 2100/3000 | val_bpc=2.0771 | pure_train=195.8 ms/st (334,661 tok/s) | wall=414.9s
+[Pareto Dense_L4_d192  | s=0] step 2400/3000 | val_bpc=2.0335 | pure_train=195.8 ms/st (334,648 tok/s) | wall=474.2s
+[Pareto Dense_L4_d192  | s=0] step 2700/3000 | val_bpc=2.0065 | pure_train=195.8 ms/st (334,642 tok/s) | wall=533.4s
+[Pareto Dense_L4_d192  | s=0] step 3000/3000 | val_bpc=1.9885 | pure_train=195.8 ms/st (334,643 tok/s) | wall=592.7s
+==> DONE Dense_L4_d192 (s=0): Val=1.9756, Test=1.9534, PureTrain=195.8 ms/st, Prefill(B=1)=14.45 ms
+
+[Pareto Dense_L4_d192  | s=1] step  300/3000 | val_bpc=3.4387 | pure_train=195.1 ms/st (335,993 tok/s) | wall=59.0s
+[Pareto Dense_L4_d192  | s=1] step  600/3000 | val_bpc=2.9030 | pure_train=195.4 ms/st (335,368 tok/s) | wall=118.3s
+[Pareto Dense_L4_d192  | s=1] step  900/3000 | val_bpc=2.5345 | pure_train=195.6 ms/st (335,106 tok/s) | wall=177.6s
+[Pareto Dense_L4_d192  | s=1] step 1200/3000 | val_bpc=2.3120 | pure_train=195.7 ms/st (334,957 tok/s) | wall=236.9s
+[Pareto Dense_L4_d192  | s=1] step 1500/3000 | val_bpc=2.1935 | pure_train=195.7 ms/st (334,828 tok/s) | wall=296.2s
+[Pareto Dense_L4_d192  | s=1] step 1800/3000 | val_bpc=2.1141 | pure_train=195.8 ms/st (334,776 tok/s) | wall=355.5s
+[Pareto Dense_L4_d192  | s=1] step 2100/3000 | val_bpc=2.0630 | pure_train=195.8 ms/st (334,709 tok/s) | wall=414.8s
+[Pareto Dense_L4_d192  | s=1] step 2400/3000 | val_bpc=2.0202 | pure_train=195.8 ms/st (334,663 tok/s) | wall=474.1s
+[Pareto Dense_L4_d192  | s=1] step 2700/3000 | val_bpc=1.9968 | pure_train=195.8 ms/st (334,637 tok/s) | wall=533.4s
+[Pareto Dense_L4_d192  | s=1] step 3000/3000 | val_bpc=1.9802 | pure_train=195.9 ms/st (334,619 tok/s) | wall=592.7s
+==> DONE Dense_L4_d192 (s=1): Val=1.9731, Test=1.9490, PureTrain=195.9 ms/st, Prefill(B=1)=14.39 ms
+
+Pareto 训练全部完成！结果已保存至: /content/mosh_a1_a2/a2_pareto_16k/a2_pareto_train_results.csv

@@ -1,0 +1,7 @@
+variant,dataset,seq_len,pos_type,seed,steps,top_k,route_scale,params_M,val_bpc,test_bpc,ms_per_step,tokens_per_sec,peak_mem_MB,ckpt_path
+Longformer_ar,enwik8,4096,learned,0,3000,8,8.0,3.219,1.7334,1.6949,112.36,583253.4,1533.2,/content/mosh_a1_a2/a4_4k_out/checkpoints/ckpt_Longformer_ar_s0_N4096_learned.pt
+Longformer_ar,enwik8,4096,learned,1,3000,8,8.0,3.219,1.7554,1.7181,113.56,577126.3,1534.7,/content/mosh_a1_a2/a4_4k_out/checkpoints/ckpt_Longformer_ar_s1_N4096_learned.pt
+Longformer_ar,enwik8,4096,learned,2,3000,8,8.0,3.219,1.7347,1.694,113.64,576723.4,1534.7,/content/mosh_a1_a2/a4_4k_out/checkpoints/ckpt_Longformer_ar_s2_N4096_learned.pt
+Longformer_fixed,enwik8,4096,learned,0,3000,8,8.0,3.219,1.8227,1.7935,112.88,580587.1,1519.7,/content/mosh_a1_a2/a4_4k_out/checkpoints/ckpt_Longformer_fixed_s0_N4096_learned.pt
+Longformer_fixed,enwik8,4096,learned,1,3000,8,8.0,3.219,1.8126,1.7817,112.85,580748.9,1519.7,/content/mosh_a1_a2/a4_4k_out/checkpoints/ckpt_Longformer_fixed_s1_N4096_learned.pt
+Longformer_fixed,enwik8,4096,learned,2,3000,8,8.0,3.219,1.8288,1.7989,112.87,580643.4,1519.7,/content/mosh_a1_a2/a4_4k_out/checkpoints/ckpt_Longformer_fixed_s2_N4096_learned.pt

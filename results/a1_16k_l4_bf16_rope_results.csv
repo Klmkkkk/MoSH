@@ -1,0 +1,16 @@
+variant,dataset,seq_len,pos_type,seed,steps,top_k,route_scale,params_M,val_bpc,test_bpc,ms_per_step,tokens_per_sec,peak_mem_MB,ckpt_path
+B1_dense,enwik8,16384,rope,0,3000,8,8.0,2.17,1.6952,1.6703,265.86,246505.3,2430.6,/content/mosh_a1_a2/a1_16k_out/checkpoints/ckpt_B1_dense_s0_N16384_rope.pt
+B1_dense,enwik8,16384,rope,1,3000,8,8.0,2.17,1.6818,1.6593,267.41,245074.6,2430.6,/content/mosh_a1_a2/a1_16k_out/checkpoints/ckpt_B1_dense_s1_N16384_rope.pt
+B1_dense,enwik8,16384,rope,2,3000,8,8.0,2.17,1.755,1.7353,266.68,245746.5,2430.6,/content/mosh_a1_a2/a1_16k_out/checkpoints/ckpt_B1_dense_s2_N16384_rope.pt
+B5_no_routing,enwik8,16384,rope,0,3000,8,8.0,2.17,1.7189,1.7077,162.34,403706.5,3070.1,/content/mosh_a1_a2/a1_16k_out/checkpoints/ckpt_B5_no_routing_s0_N16384_rope.pt
+B5_no_routing,enwik8,16384,rope,1,3000,8,8.0,2.17,1.6981,1.681,162.46,403406.5,3070.1,/content/mosh_a1_a2/a1_16k_out/checkpoints/ckpt_B5_no_routing_s1_N16384_rope.pt
+B5_no_routing,enwik8,16384,rope,2,3000,8,8.0,2.17,1.7216,1.7083,162.44,403452.9,3070.1,/content/mosh_a1_a2/a1_16k_out/checkpoints/ckpt_B5_no_routing_s2_N16384_rope.pt
+Longformer_ar,enwik8,16384,rope,0,3000,8,8.0,2.17,1.6465,1.619,156.64,418373.4,3250.3,/content/mosh_a1_a2/a1_16k_out/checkpoints/ckpt_Longformer_ar_s0_N16384_rope.pt
+Longformer_ar,enwik8,16384,rope,1,3000,8,8.0,2.17,1.6282,1.5991,156.67,418305.5,3250.3,/content/mosh_a1_a2/a1_16k_out/checkpoints/ckpt_Longformer_ar_s1_N16384_rope.pt
+Longformer_ar,enwik8,16384,rope,2,3000,8,8.0,2.17,1.6149,1.5823,156.62,418431.1,3250.3,/content/mosh_a1_a2/a1_16k_out/checkpoints/ckpt_Longformer_ar_s2_N16384_rope.pt
+B5_no_global,enwik8,16384,rope,0,3000,4,8.0,2.238,1.7932,1.7809,187.66,349226.3,3425.0,/content/mosh_a1_a2/a1_16k_out/checkpoints/ckpt_B5_no_global_s0_N16384_rope.pt
+B5_no_global,enwik8,16384,rope,1,3000,4,8.0,2.238,1.776,1.7579,187.65,349242.1,3425.0,/content/mosh_a1_a2/a1_16k_out/checkpoints/ckpt_B5_no_global_s1_N16384_rope.pt
+B5_no_global,enwik8,16384,rope,2,3000,4,8.0,2.238,1.7759,1.7583,187.67,349202.8,3425.0,/content/mosh_a1_a2/a1_16k_out/checkpoints/ckpt_B5_no_global_s2_N16384_rope.pt
+MoSH_full,enwik8,16384,rope,0,3000,4,8.0,2.241,1.7717,1.7533,230.87,283867.0,3892.5,/content/mosh_a1_a2/a1_16k_out/checkpoints/ckpt_MoSH_full_s0_N16384_rope.pt
+MoSH_full,enwik8,16384,rope,1,3000,4,8.0,2.241,1.7826,1.774,230.8,283955.2,3892.5,/content/mosh_a1_a2/a1_16k_out/checkpoints/ckpt_MoSH_full_s1_N16384_rope.pt
+MoSH_full,enwik8,16384,rope,2,3000,4,8.0,2.241,1.7759,1.7632,230.82,283926.7,3892.5,/content/mosh_a1_a2/a1_16k_out/checkpoints/ckpt_MoSH_full_s2_N16384_rope.pt

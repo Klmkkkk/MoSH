@@ -1,0 +1,2050 @@
+[
+  {
+    "variant": "B1_dense",
+    "dataset": "enwik8",
+    "seq_len": 16384,
+    "period": 129,
+    "min_recall_dist": 256,
+    "seed": 0,
+    "steps": 3000,
+    "cfg_top_k": 4,
+    "active_heads": "8/8 (100.0%)",
+    "route_scale": 8.0,
+    "aux_weight": 0.001,
+    "router_type": "mlp64",
+    "loss_mode": "balanced",
+    "params_M": 2.191,
+    "router_params_K": 0.0,
+    "val_balanced_loss": 1.0544,
+    "val_txt_bpc": 1.7712,
+    "val_per_acc": 100.0,
+    "val_ret_acc": 27.54,
+    "test_txt_bpc": 1.7679,
+    "test_per_acc": 100.0,
+    "test_ret_acc": 27.6,
+    "mean_exact_js_div": 0.0,
+    "mean_exact_cmi_bits": 0.0,
+    "mean_exact_js_excess": 0.0,
+    "mean_exact_cmi_excess": 0.0,
+    "mean_txt_per_exact_js_div": 0.0,
+    "mean_txt_per_exact_cmi_bits": 0.0,
+    "mean_txt_per_exact_js_excess": 0.0,
+    "mean_txt_per_exact_cmi_excess": 0.0,
+    "ms_per_step": 267.43,
+    "tokens_per_sec": 245056.8,
+    "peak_mem_MB": 2479.7,
+    "h8_cos_sim": null,
+    "ckpt_path": "/content/multimode_seq16384_out/checkpoints/ckpt_B1_dense_s0_N16384.pt",
+    "dynamic_diag": null,
+    "val_curve": [
+      {
+        "step": 300,
+        "txt_bpc": 3.177,
+        "per_acc": 99.99,
+        "ret_acc": 7.2,
+        "balanced_loss": 1.6711
+      },
+      {
+        "step": 600,
+        "txt_bpc": 2.4024,
+        "per_acc": 100.0,
+        "ret_acc": 4.34,
+        "balanced_loss": 1.4851
+      },
+      {
+        "step": 900,
+        "txt_bpc": 2.1339,
+        "per_acc": 100.0,
+        "ret_acc": 6.88,
+        "balanced_loss": 1.4197
+      },
+      {
+        "step": 1200,
+        "txt_bpc": 1.9938,
+        "per_acc": 100.0,
+        "ret_acc": 7.22,
+        "balanced_loss": 1.3878
+      },
+      {
+        "step": 1500,
+        "txt_bpc": 1.9146,
+        "per_acc": 100.0,
+        "ret_acc": 16.95,
+        "balanced_loss": 1.2978
+      },
+      {
+        "step": 1800,
+        "txt_bpc": 1.872,
+        "per_acc": 100.0,
+        "ret_acc": 25.73,
+        "balanced_loss": 1.15
+      },
+      {
+        "step": 2100,
+        "txt_bpc": 1.8349,
+        "per_acc": 100.0,
+        "ret_acc": 27.34,
+        "balanced_loss": 1.1009
+      },
+      {
+        "step": 2400,
+        "txt_bpc": 1.8057,
+        "per_acc": 100.0,
+        "ret_acc": 27.31,
+        "balanced_loss": 1.077
+      },
+      {
+        "step": 2700,
+        "txt_bpc": 1.7893,
+        "per_acc": 100.0,
+        "ret_acc": 27.8,
+        "balanced_loss": 1.0621
+      },
+      {
+        "step": 3000,
+        "txt_bpc": 1.7803,
+        "per_acc": 100.0,
+        "ret_acc": 27.91,
+        "balanced_loss": 1.0535
+      }
+    ]
+  },
+  {
+    "variant": "B1_dense",
+    "dataset": "enwik8",
+    "seq_len": 16384,
+    "period": 129,
+    "min_recall_dist": 256,
+    "seed": 1,
+    "steps": 3000,
+    "cfg_top_k": 4,
+    "active_heads": "8/8 (100.0%)",
+    "route_scale": 8.0,
+    "aux_weight": 0.001,
+    "router_type": "mlp64",
+    "loss_mode": "balanced",
+    "params_M": 2.191,
+    "router_params_K": 0.0,
+    "val_balanced_loss": 1.0379,
+    "val_txt_bpc": 1.7572,
+    "val_per_acc": 100.0,
+    "val_ret_acc": 27.99,
+    "test_txt_bpc": 1.7459,
+    "test_per_acc": 100.0,
+    "test_ret_acc": 28.11,
+    "mean_exact_js_div": 0.0,
+    "mean_exact_cmi_bits": 0.0,
+    "mean_exact_js_excess": 0.0,
+    "mean_exact_cmi_excess": 0.0,
+    "mean_txt_per_exact_js_div": 0.0,
+    "mean_txt_per_exact_cmi_bits": 0.0,
+    "mean_txt_per_exact_js_excess": 0.0,
+    "mean_txt_per_exact_cmi_excess": 0.0,
+    "ms_per_step": 267.51,
+    "tokens_per_sec": 244980.9,
+    "peak_mem_MB": 2479.7,
+    "h8_cos_sim": null,
+    "ckpt_path": "/content/multimode_seq16384_out/checkpoints/ckpt_B1_dense_s1_N16384.pt",
+    "dynamic_diag": null,
+    "val_curve": [
+      {
+        "step": 300,
+        "txt_bpc": 3.1049,
+        "per_acc": 100.0,
+        "ret_acc": 6.79,
+        "balanced_loss": 1.6503
+      },
+      {
+        "step": 600,
+        "txt_bpc": 2.3369,
+        "per_acc": 100.0,
+        "ret_acc": 5.95,
+        "balanced_loss": 1.4749
+      },
+      {
+        "step": 900,
+        "txt_bpc": 2.1066,
+        "per_acc": 100.0,
+        "ret_acc": 6.77,
+        "balanced_loss": 1.4128
+      },
+      {
+        "step": 1200,
+        "txt_bpc": 2.0036,
+        "per_acc": 100.0,
+        "ret_acc": 17.41,
+        "balanced_loss": 1.3071
+      },
+      {
+        "step": 1500,
+        "txt_bpc": 1.914,
+        "per_acc": 100.0,
+        "ret_acc": 22.96,
+        "balanced_loss": 1.1739
+      },
+      {
+        "step": 1800,
+        "txt_bpc": 1.8624,
+        "per_acc": 100.0,
+        "ret_acc": 26.22,
+        "balanced_loss": 1.1156
+      },
+      {
+        "step": 2100,
+        "txt_bpc": 1.8184,
+        "per_acc": 100.0,
+        "ret_acc": 26.75,
+        "balanced_loss": 1.0791
+      },
+      {
+        "step": 2400,
+        "txt_bpc": 1.7921,
+        "per_acc": 100.0,
+        "ret_acc": 26.99,
+        "balanced_loss": 1.0612
+      },
+      {
+        "step": 2700,
+        "txt_bpc": 1.7752,
+        "per_acc": 100.0,
+        "ret_acc": 27.09,
+        "balanced_loss": 1.0486
+      },
+      {
+        "step": 3000,
+        "txt_bpc": 1.7659,
+        "per_acc": 100.0,
+        "ret_acc": 27.87,
+        "balanced_loss": 1.0371
+      }
+    ]
+  },
+  {
+    "variant": "B5_no_routing",
+    "dataset": "enwik8",
+    "seq_len": 16384,
+    "period": 129,
+    "min_recall_dist": 256,
+    "seed": 0,
+    "steps": 3000,
+    "cfg_top_k": 4,
+    "active_heads": "8/8 (100.0%)",
+    "route_scale": 8.0,
+    "aux_weight": 0.001,
+    "router_type": "mlp64",
+    "loss_mode": "balanced",
+    "params_M": 2.191,
+    "router_params_K": 0.0,
+    "val_balanced_loss": 1.0264,
+    "val_txt_bpc": 1.8159,
+    "val_per_acc": 100.0,
+    "val_ret_acc": 28.15,
+    "test_txt_bpc": 1.8103,
+    "test_per_acc": 100.0,
+    "test_ret_acc": 28.28,
+    "mean_exact_js_div": 0.0,
+    "mean_exact_cmi_bits": 0.0,
+    "mean_exact_js_excess": 0.0,
+    "mean_exact_cmi_excess": 0.0,
+    "mean_txt_per_exact_js_div": 0.0,
+    "mean_txt_per_exact_cmi_bits": 0.0,
+    "mean_txt_per_exact_js_excess": 0.0,
+    "mean_txt_per_exact_cmi_excess": 0.0,
+    "ms_per_step": 167.24,
+    "tokens_per_sec": 391868.2,
+    "peak_mem_MB": 3120.0,
+    "h8_cos_sim": null,
+    "ckpt_path": "/content/multimode_seq16384_out/checkpoints/ckpt_B5_no_routing_s0_N16384.pt",
+    "dynamic_diag": null,
+    "val_curve": [
+      {
+        "step": 300,
+        "txt_bpc": 2.6852,
+        "per_acc": 100.0,
+        "ret_acc": 7.08,
+        "balanced_loss": 1.556
+      },
+      {
+        "step": 600,
+        "txt_bpc": 2.2255,
+        "per_acc": 100.0,
+        "ret_acc": 5.05,
+        "balanced_loss": 1.4459
+      },
+      {
+        "step": 900,
+        "txt_bpc": 2.0619,
+        "per_acc": 100.0,
+        "ret_acc": 11.88,
+        "balanced_loss": 1.3867
+      },
+      {
+        "step": 1200,
+        "txt_bpc": 1.9823,
+        "per_acc": 100.0,
+        "ret_acc": 19.36,
+        "balanced_loss": 1.2867
+      },
+      {
+        "step": 1500,
+        "txt_bpc": 1.9305,
+        "per_acc": 100.0,
+        "ret_acc": 24.94,
+        "balanced_loss": 1.1791
+      },
+      {
+        "step": 1800,
+        "txt_bpc": 1.8939,
+        "per_acc": 100.0,
+        "ret_acc": 26.1,
+        "balanced_loss": 1.1178
+      },
+      {
+        "step": 2100,
+        "txt_bpc": 1.8657,
+        "per_acc": 100.0,
+        "ret_acc": 27.32,
+        "balanced_loss": 1.0751
+      },
+      {
+        "step": 2400,
+        "txt_bpc": 1.8437,
+        "per_acc": 100.0,
+        "ret_acc": 27.22,
+        "balanced_loss": 1.0485
+      },
+      {
+        "step": 2700,
+        "txt_bpc": 1.831,
+        "per_acc": 100.0,
+        "ret_acc": 28.0,
+        "balanced_loss": 1.031
+      },
+      {
+        "step": 3000,
+        "txt_bpc": 1.8235,
+        "per_acc": 100.0,
+        "ret_acc": 28.26,
+        "balanced_loss": 1.0233
+      }
+    ]
+  },
+  {
+    "variant": "B5_no_routing",
+    "dataset": "enwik8",
+    "seq_len": 16384,
+    "period": 129,
+    "min_recall_dist": 256,
+    "seed": 1,
+    "steps": 3000,
+    "cfg_top_k": 4,
+    "active_heads": "8/8 (100.0%)",
+    "route_scale": 8.0,
+    "aux_weight": 0.001,
+    "router_type": "mlp64",
+    "loss_mode": "balanced",
+    "params_M": 2.191,
+    "router_params_K": 0.0,
+    "val_balanced_loss": 1.0301,
+    "val_txt_bpc": 1.8094,
+    "val_per_acc": 100.0,
+    "val_ret_acc": 28.02,
+    "test_txt_bpc": 1.8027,
+    "test_per_acc": 100.0,
+    "test_ret_acc": 28.19,
+    "mean_exact_js_div": 0.0,
+    "mean_exact_cmi_bits": 0.0,
+    "mean_exact_js_excess": 0.0,
+    "mean_exact_cmi_excess": 0.0,
+    "mean_txt_per_exact_js_div": 0.0,
+    "mean_txt_per_exact_cmi_bits": 0.0,
+    "mean_txt_per_exact_js_excess": 0.0,
+    "mean_txt_per_exact_cmi_excess": 0.0,
+    "ms_per_step": 167.2,
+    "tokens_per_sec": 391952.8,
+    "peak_mem_MB": 3120.0,
+    "h8_cos_sim": null,
+    "ckpt_path": "/content/multimode_seq16384_out/checkpoints/ckpt_B5_no_routing_s1_N16384.pt",
+    "dynamic_diag": null,
+    "val_curve": [
+      {
+        "step": 300,
+        "txt_bpc": 2.6795,
+        "per_acc": 100.0,
+        "ret_acc": 6.94,
+        "balanced_loss": 1.5492
+      },
+      {
+        "step": 600,
+        "txt_bpc": 2.2112,
+        "per_acc": 100.0,
+        "ret_acc": 5.95,
+        "balanced_loss": 1.4448
+      },
+      {
+        "step": 900,
+        "txt_bpc": 2.0577,
+        "per_acc": 100.0,
+        "ret_acc": 6.8,
+        "balanced_loss": 1.4016
+      },
+      {
+        "step": 1200,
+        "txt_bpc": 1.973,
+        "per_acc": 100.0,
+        "ret_acc": 15.43,
+        "balanced_loss": 1.3261
+      },
+      {
+        "step": 1500,
+        "txt_bpc": 1.9216,
+        "per_acc": 100.0,
+        "ret_acc": 23.12,
+        "balanced_loss": 1.2058
+      },
+      {
+        "step": 1800,
+        "txt_bpc": 1.8875,
+        "per_acc": 100.0,
+        "ret_acc": 26.5,
+        "balanced_loss": 1.1252
+      },
+      {
+        "step": 2100,
+        "txt_bpc": 1.8583,
+        "per_acc": 100.0,
+        "ret_acc": 27.11,
+        "balanced_loss": 1.0814
+      },
+      {
+        "step": 2400,
+        "txt_bpc": 1.8368,
+        "per_acc": 100.0,
+        "ret_acc": 27.18,
+        "balanced_loss": 1.052
+      },
+      {
+        "step": 2700,
+        "txt_bpc": 1.8253,
+        "per_acc": 100.0,
+        "ret_acc": 28.5,
+        "balanced_loss": 1.0358
+      },
+      {
+        "step": 3000,
+        "txt_bpc": 1.8179,
+        "per_acc": 100.0,
+        "ret_acc": 27.96,
+        "balanced_loss": 1.0283
+      }
+    ]
+  },
+  {
+    "variant": "MoSH_no_routing",
+    "dataset": "enwik8",
+    "seq_len": 16384,
+    "period": 129,
+    "min_recall_dist": 256,
+    "seed": 0,
+    "steps": 3000,
+    "cfg_top_k": 4,
+    "active_heads": "8/8 (100.0%)",
+    "route_scale": 8.0,
+    "aux_weight": 0.001,
+    "router_type": "mlp64",
+    "loss_mode": "balanced",
+    "params_M": 2.193,
+    "router_params_K": 0.0,
+    "val_balanced_loss": 1.0549,
+    "val_txt_bpc": 1.8574,
+    "val_per_acc": 100.0,
+    "val_ret_acc": 27.98,
+    "test_txt_bpc": 1.8517,
+    "test_per_acc": 100.0,
+    "test_ret_acc": 27.94,
+    "mean_exact_js_div": 0.0,
+    "mean_exact_cmi_bits": 0.0,
+    "mean_exact_js_excess": 0.0,
+    "mean_exact_cmi_excess": 0.0,
+    "mean_txt_per_exact_js_div": 0.0,
+    "mean_txt_per_exact_cmi_bits": 0.0,
+    "mean_txt_per_exact_js_excess": 0.0,
+    "mean_txt_per_exact_cmi_excess": 0.0,
+    "ms_per_step": 203.8,
+    "tokens_per_sec": 321572.0,
+    "peak_mem_MB": 3496.3,
+    "h8_cos_sim": 0.8224,
+    "ckpt_path": "/content/multimode_seq16384_out/checkpoints/ckpt_MoSH_no_routing_s0_N16384.pt",
+    "dynamic_diag": null,
+    "val_curve": [
+      {
+        "step": 300,
+        "txt_bpc": 2.7051,
+        "per_acc": 100.0,
+        "ret_acc": 7.08,
+        "balanced_loss": 1.561
+      },
+      {
+        "step": 600,
+        "txt_bpc": 2.2282,
+        "per_acc": 100.0,
+        "ret_acc": 5.83,
+        "balanced_loss": 1.4449
+      },
+      {
+        "step": 900,
+        "txt_bpc": 2.0849,
+        "per_acc": 100.0,
+        "ret_acc": 6.13,
+        "balanced_loss": 1.4057
+      },
+      {
+        "step": 1200,
+        "txt_bpc": 2.0085,
+        "per_acc": 100.0,
+        "ret_acc": 14.1,
+        "balanced_loss": 1.3545
+      },
+      {
+        "step": 1500,
+        "txt_bpc": 1.9612,
+        "per_acc": 100.0,
+        "ret_acc": 20.58,
+        "balanced_loss": 1.2517
+      },
+      {
+        "step": 1800,
+        "txt_bpc": 1.9301,
+        "per_acc": 100.0,
+        "ret_acc": 25.29,
+        "balanced_loss": 1.1659
+      },
+      {
+        "step": 2100,
+        "txt_bpc": 1.9055,
+        "per_acc": 100.0,
+        "ret_acc": 26.74,
+        "balanced_loss": 1.1146
+      },
+      {
+        "step": 2400,
+        "txt_bpc": 1.8882,
+        "per_acc": 100.0,
+        "ret_acc": 28.06,
+        "balanced_loss": 1.0823
+      },
+      {
+        "step": 2700,
+        "txt_bpc": 1.8724,
+        "per_acc": 100.0,
+        "ret_acc": 28.05,
+        "balanced_loss": 1.0639
+      },
+      {
+        "step": 3000,
+        "txt_bpc": 1.8654,
+        "per_acc": 100.0,
+        "ret_acc": 27.8,
+        "balanced_loss": 1.053
+      }
+    ]
+  },
+  {
+    "variant": "MoSH_no_routing",
+    "dataset": "enwik8",
+    "seq_len": 16384,
+    "period": 129,
+    "min_recall_dist": 256,
+    "seed": 1,
+    "steps": 3000,
+    "cfg_top_k": 4,
+    "active_heads": "8/8 (100.0%)",
+    "route_scale": 8.0,
+    "aux_weight": 0.001,
+    "router_type": "mlp64",
+    "loss_mode": "balanced",
+    "params_M": 2.193,
+    "router_params_K": 0.0,
+    "val_balanced_loss": 1.0307,
+    "val_txt_bpc": 1.8215,
+    "val_per_acc": 100.0,
+    "val_ret_acc": 28.31,
+    "test_txt_bpc": 1.816,
+    "test_per_acc": 100.0,
+    "test_ret_acc": 28.18,
+    "mean_exact_js_div": 0.0,
+    "mean_exact_cmi_bits": 0.0,
+    "mean_exact_js_excess": 0.0,
+    "mean_exact_cmi_excess": 0.0,
+    "mean_txt_per_exact_js_div": 0.0,
+    "mean_txt_per_exact_cmi_bits": 0.0,
+    "mean_txt_per_exact_js_excess": 0.0,
+    "mean_txt_per_exact_cmi_excess": 0.0,
+    "ms_per_step": 203.78,
+    "tokens_per_sec": 321605.5,
+    "peak_mem_MB": 3496.3,
+    "h8_cos_sim": 0.9082,
+    "ckpt_path": "/content/multimode_seq16384_out/checkpoints/ckpt_MoSH_no_routing_s1_N16384.pt",
+    "dynamic_diag": null,
+    "val_curve": [
+      {
+        "step": 300,
+        "txt_bpc": 2.7011,
+        "per_acc": 100.0,
+        "ret_acc": 6.61,
+        "balanced_loss": 1.5558
+      },
+      {
+        "step": 600,
+        "txt_bpc": 2.2378,
+        "per_acc": 100.0,
+        "ret_acc": 5.95,
+        "balanced_loss": 1.4502
+      },
+      {
+        "step": 900,
+        "txt_bpc": 2.0738,
+        "per_acc": 100.0,
+        "ret_acc": 12.01,
+        "balanced_loss": 1.3915
+      },
+      {
+        "step": 1200,
+        "txt_bpc": 1.9893,
+        "per_acc": 100.0,
+        "ret_acc": 19.88,
+        "balanced_loss": 1.2887
+      },
+      {
+        "step": 1500,
+        "txt_bpc": 1.9368,
+        "per_acc": 100.0,
+        "ret_acc": 24.76,
+        "balanced_loss": 1.181
+      },
+      {
+        "step": 1800,
+        "txt_bpc": 1.9017,
+        "per_acc": 100.0,
+        "ret_acc": 27.26,
+        "balanced_loss": 1.1193
+      },
+      {
+        "step": 2100,
+        "txt_bpc": 1.8762,
+        "per_acc": 100.0,
+        "ret_acc": 27.86,
+        "balanced_loss": 1.0726
+      },
+      {
+        "step": 2400,
+        "txt_bpc": 1.8516,
+        "per_acc": 100.0,
+        "ret_acc": 28.35,
+        "balanced_loss": 1.0492
+      },
+      {
+        "step": 2700,
+        "txt_bpc": 1.8396,
+        "per_acc": 100.0,
+        "ret_acc": 28.47,
+        "balanced_loss": 1.035
+      },
+      {
+        "step": 3000,
+        "txt_bpc": 1.8302,
+        "per_acc": 100.0,
+        "ret_acc": 28.24,
+        "balanced_loss": 1.0287
+      }
+    ]
+  },
+  {
+    "variant": "S3_static_pos",
+    "dataset": "enwik8",
+    "seq_len": 16384,
+    "period": 129,
+    "min_recall_dist": 256,
+    "seed": 0,
+    "steps": 3000,
+    "cfg_top_k": 4,
+    "active_heads": "5/8 (62.5%)",
+    "route_scale": 8.0,
+    "aux_weight": 0.001,
+    "router_type": "mlp64",
+    "loss_mode": "balanced",
+    "params_M": 2.783,
+    "router_params_K": 589.82,
+    "val_balanced_loss": 1.1349,
+    "val_txt_bpc": 1.9601,
+    "val_per_acc": 100.0,
+    "val_ret_acc": 26.99,
+    "test_txt_bpc": 1.9513,
+    "test_per_acc": 100.0,
+    "test_ret_acc": 27.06,
+    "mean_exact_js_div": 0.0,
+    "mean_exact_cmi_bits": 0.0,
+    "mean_exact_js_excess": 0.0,
+    "mean_exact_cmi_excess": 0.0,
+    "mean_txt_per_exact_js_div": 0.0,
+    "mean_txt_per_exact_cmi_bits": 0.0,
+    "mean_txt_per_exact_js_excess": 0.0,
+    "mean_txt_per_exact_cmi_excess": 0.0,
+    "ms_per_step": 227.57,
+    "tokens_per_sec": 287987.4,
+    "peak_mem_MB": 3667.2,
+    "h8_cos_sim": 0.4247,
+    "ckpt_path": "/content/multimode_seq16384_out/checkpoints/ckpt_S3_static_pos_s0_N16384.pt",
+    "dynamic_diag": {
+      "regime_routing_freq": [
+        [
+          [
+            0.5397,
+            0.5463,
+            0.5908,
+            0.5784,
+            0.5806,
+            0.5795,
+            0.5847
+          ],
+          [
+            0.5374,
+            0.5488,
+            0.5887,
+            0.5837,
+            0.5822,
+            0.5816,
+            0.5777
+          ],
+          [
+            0.5334,
+            0.5522,
+            0.5861,
+            0.5853,
+            0.5876,
+            0.5871,
+            0.5683
+          ]
+        ],
+        [
+          [
+            0.581,
+            0.5584,
+            0.5685,
+            0.5774,
+            0.5706,
+            0.5687,
+            0.5754
+          ],
+          [
+            0.5733,
+            0.5608,
+            0.5674,
+            0.5782,
+            0.5775,
+            0.5748,
+            0.5681
+          ],
+          [
+            0.5653,
+            0.5638,
+            0.5729,
+            0.5798,
+            0.5803,
+            0.5857,
+            0.5522
+          ]
+        ],
+        [
+          [
+            0.5496,
+            0.5517,
+            0.5893,
+            0.587,
+            0.5722,
+            0.5689,
+            0.5813
+          ],
+          [
+            0.55,
+            0.5535,
+            0.5841,
+            0.582,
+            0.5786,
+            0.5799,
+            0.572
+          ],
+          [
+            0.5519,
+            0.5616,
+            0.572,
+            0.5746,
+            0.5852,
+            0.6057,
+            0.5489
+          ]
+        ],
+        [
+          [
+            0.5866,
+            0.5569,
+            0.5635,
+            0.5802,
+            0.5733,
+            0.5642,
+            0.5753
+          ],
+          [
+            0.5809,
+            0.556,
+            0.566,
+            0.5777,
+            0.5736,
+            0.5787,
+            0.5671
+          ],
+          [
+            0.5669,
+            0.5603,
+            0.5679,
+            0.5637,
+            0.5727,
+            0.6112,
+            0.5572
+          ]
+        ]
+      ],
+      "regime_norm_entropy": [
+        [
+          0.9997,
+          0.9997,
+          0.9997
+        ],
+        [
+          0.9997,
+          0.9997,
+          0.9997
+        ],
+        [
+          0.9997,
+          0.9997,
+          0.9997
+        ],
+        [
+          0.9998,
+          0.9998,
+          0.9998
+        ]
+      ],
+      "exact_all": {
+        "js_raw_per_layer": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "cmi_raw_per_layer": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "js_null_per_layer": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "cmi_null_per_layer": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "js_excess_per_layer": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "cmi_excess_per_layer": [
+          -0.0,
+          -0.0,
+          -0.0,
+          -0.0
+        ],
+        "mean_js_raw": 0.0,
+        "mean_cmi_raw": 0.0,
+        "mean_js_null": 0.0,
+        "mean_cmi_null": 0.0,
+        "mean_js_excess": 0.0,
+        "mean_cmi_excess": 0.0
+      },
+      "exact_txt_per": {
+        "js_raw_per_layer": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "cmi_raw_per_layer": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "js_null_per_layer": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "cmi_null_per_layer": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "js_excess_per_layer": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "cmi_excess_per_layer": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "mean_js_raw": 0.0,
+        "mean_cmi_raw": 0.0,
+        "mean_js_null": 0.0,
+        "mean_cmi_null": 0.0,
+        "mean_js_excess": 0.0,
+        "mean_cmi_excess": 0.0
+      },
+      "mean_exact_js_div": 0.0,
+      "mean_exact_cmi_bits": 0.0,
+      "mean_exact_js_excess": 0.0,
+      "mean_exact_cmi_excess": 0.0,
+      "mean_txt_per_exact_js_div": 0.0,
+      "mean_txt_per_exact_cmi_bits": 0.0,
+      "mean_txt_per_exact_js_excess": 0.0,
+      "mean_txt_per_exact_cmi_excess": 0.0
+    },
+    "val_curve": [
+      {
+        "step": 300,
+        "txt_bpc": 2.9412,
+        "per_acc": 99.97,
+        "ret_acc": 7.05,
+        "balanced_loss": 1.616
+      },
+      {
+        "step": 600,
+        "txt_bpc": 2.4112,
+        "per_acc": 99.99,
+        "ret_acc": 5.23,
+        "balanced_loss": 1.4882
+      },
+      {
+        "step": 900,
+        "txt_bpc": 2.2148,
+        "per_acc": 100.0,
+        "ret_acc": 6.26,
+        "balanced_loss": 1.4382
+      },
+      {
+        "step": 1200,
+        "txt_bpc": 2.1132,
+        "per_acc": 100.0,
+        "ret_acc": 10.65,
+        "balanced_loss": 1.4084
+      },
+      {
+        "step": 1500,
+        "txt_bpc": 2.058,
+        "per_acc": 100.0,
+        "ret_acc": 15.71,
+        "balanced_loss": 1.3479
+      },
+      {
+        "step": 1800,
+        "txt_bpc": 2.0267,
+        "per_acc": 99.99,
+        "ret_acc": 20.98,
+        "balanced_loss": 1.2756
+      },
+      {
+        "step": 2100,
+        "txt_bpc": 2.0048,
+        "per_acc": 100.0,
+        "ret_acc": 23.82,
+        "balanced_loss": 1.2158
+      },
+      {
+        "step": 2400,
+        "txt_bpc": 1.9881,
+        "per_acc": 100.0,
+        "ret_acc": 24.85,
+        "balanced_loss": 1.18
+      },
+      {
+        "step": 2700,
+        "txt_bpc": 1.9771,
+        "per_acc": 100.0,
+        "ret_acc": 26.83,
+        "balanced_loss": 1.1528
+      },
+      {
+        "step": 3000,
+        "txt_bpc": 1.9694,
+        "per_acc": 100.0,
+        "ret_acc": 27.03,
+        "balanced_loss": 1.1379
+      }
+    ]
+  },
+  {
+    "variant": "S3_static_pos",
+    "dataset": "enwik8",
+    "seq_len": 16384,
+    "period": 129,
+    "min_recall_dist": 256,
+    "seed": 1,
+    "steps": 3000,
+    "cfg_top_k": 4,
+    "active_heads": "5/8 (62.5%)",
+    "route_scale": 8.0,
+    "aux_weight": 0.001,
+    "router_type": "mlp64",
+    "loss_mode": "balanced",
+    "params_M": 2.783,
+    "router_params_K": 589.82,
+    "val_balanced_loss": 1.1986,
+    "val_txt_bpc": 1.9362,
+    "val_per_acc": 100.0,
+    "val_ret_acc": 24.13,
+    "test_txt_bpc": 1.93,
+    "test_per_acc": 100.0,
+    "test_ret_acc": 24.28,
+    "mean_exact_js_div": 0.0,
+    "mean_exact_cmi_bits": 0.0,
+    "mean_exact_js_excess": 0.0,
+    "mean_exact_cmi_excess": 0.0,
+    "mean_txt_per_exact_js_div": 0.0,
+    "mean_txt_per_exact_cmi_bits": 0.0,
+    "mean_txt_per_exact_js_excess": 0.0,
+    "mean_txt_per_exact_cmi_excess": 0.0,
+    "ms_per_step": 227.1,
+    "tokens_per_sec": 288576.9,
+    "peak_mem_MB": 3667.2,
+    "h8_cos_sim": 0.5726,
+    "ckpt_path": "/content/multimode_seq16384_out/checkpoints/ckpt_S3_static_pos_s1_N16384.pt",
+    "dynamic_diag": {
+      "regime_routing_freq": [
+        [
+          [
+            0.5365,
+            0.542,
+            0.5936,
+            0.5864,
+            0.5812,
+            0.5743,
+            0.586
+          ],
+          [
+            0.5345,
+            0.5452,
+            0.5906,
+            0.5888,
+            0.5813,
+            0.5781,
+            0.5814
+          ],
+          [
+            0.539,
+            0.5447,
+            0.5876,
+            0.5936,
+            0.5852,
+            0.5833,
+            0.5667
+          ]
+        ],
+        [
+          [
+            0.5854,
+            0.5403,
+            0.5632,
+            0.5861,
+            0.5786,
+            0.5687,
+            0.5777
+          ],
+          [
+            0.5833,
+            0.5408,
+            0.5648,
+            0.5849,
+            0.579,
+            0.5774,
+            0.5698
+          ],
+          [
+            0.581,
+            0.544,
+            0.565,
+            0.5908,
+            0.5679,
+            0.5991,
+            0.5523
+          ]
+        ],
+        [
+          [
+            0.5731,
+            0.5755,
+            0.5671,
+            0.5778,
+            0.5694,
+            0.5636,
+            0.5735
+          ],
+          [
+            0.5687,
+            0.5734,
+            0.5671,
+            0.5686,
+            0.5789,
+            0.5767,
+            0.5666
+          ],
+          [
+            0.5666,
+            0.5661,
+            0.5692,
+            0.5592,
+            0.589,
+            0.6012,
+            0.5487
+          ]
+        ],
+        [
+          [
+            0.557,
+            0.5658,
+            0.586,
+            0.5834,
+            0.576,
+            0.557,
+            0.5748
+          ],
+          [
+            0.5573,
+            0.566,
+            0.583,
+            0.5804,
+            0.5728,
+            0.5735,
+            0.5669
+          ],
+          [
+            0.5588,
+            0.5696,
+            0.5808,
+            0.5691,
+            0.5653,
+            0.6063,
+            0.5501
+          ]
+        ]
+      ],
+      "regime_norm_entropy": [
+        [
+          0.9997,
+          0.9997,
+          0.9997
+        ],
+        [
+          0.9997,
+          0.9997,
+          0.9997
+        ],
+        [
+          0.9998,
+          0.9998,
+          0.9998
+        ],
+        [
+          0.9998,
+          0.9998,
+          0.9998
+        ]
+      ],
+      "exact_all": {
+        "js_raw_per_layer": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "cmi_raw_per_layer": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "js_null_per_layer": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "cmi_null_per_layer": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "js_excess_per_layer": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "cmi_excess_per_layer": [
+          -0.0,
+          -0.0,
+          -0.0,
+          -0.0
+        ],
+        "mean_js_raw": 0.0,
+        "mean_cmi_raw": 0.0,
+        "mean_js_null": 0.0,
+        "mean_cmi_null": 0.0,
+        "mean_js_excess": 0.0,
+        "mean_cmi_excess": 0.0
+      },
+      "exact_txt_per": {
+        "js_raw_per_layer": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "cmi_raw_per_layer": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "js_null_per_layer": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "cmi_null_per_layer": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "js_excess_per_layer": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "cmi_excess_per_layer": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "mean_js_raw": 0.0,
+        "mean_cmi_raw": 0.0,
+        "mean_js_null": 0.0,
+        "mean_cmi_null": 0.0,
+        "mean_js_excess": 0.0,
+        "mean_cmi_excess": 0.0
+      },
+      "mean_exact_js_div": 0.0,
+      "mean_exact_cmi_bits": 0.0,
+      "mean_exact_js_excess": 0.0,
+      "mean_exact_cmi_excess": 0.0,
+      "mean_txt_per_exact_js_div": 0.0,
+      "mean_txt_per_exact_cmi_bits": 0.0,
+      "mean_txt_per_exact_js_excess": 0.0,
+      "mean_txt_per_exact_cmi_excess": 0.0
+    },
+    "val_curve": [
+      {
+        "step": 300,
+        "txt_bpc": 2.9582,
+        "per_acc": 99.98,
+        "ret_acc": 6.71,
+        "balanced_loss": 1.615
+      },
+      {
+        "step": 600,
+        "txt_bpc": 2.4108,
+        "per_acc": 99.99,
+        "ret_acc": 5.95,
+        "balanced_loss": 1.4928
+      },
+      {
+        "step": 900,
+        "txt_bpc": 2.2105,
+        "per_acc": 100.0,
+        "ret_acc": 6.77,
+        "balanced_loss": 1.4381
+      },
+      {
+        "step": 1200,
+        "txt_bpc": 2.1112,
+        "per_acc": 100.0,
+        "ret_acc": 6.4,
+        "balanced_loss": 1.4132
+      },
+      {
+        "step": 1500,
+        "txt_bpc": 2.0452,
+        "per_acc": 100.0,
+        "ret_acc": 8.85,
+        "balanced_loss": 1.3932
+      },
+      {
+        "step": 1800,
+        "txt_bpc": 2.0056,
+        "per_acc": 100.0,
+        "ret_acc": 13.24,
+        "balanced_loss": 1.3592
+      },
+      {
+        "step": 2100,
+        "txt_bpc": 1.9749,
+        "per_acc": 100.0,
+        "ret_acc": 18.61,
+        "balanced_loss": 1.3006
+      },
+      {
+        "step": 2400,
+        "txt_bpc": 1.9577,
+        "per_acc": 100.0,
+        "ret_acc": 21.1,
+        "balanced_loss": 1.257
+      },
+      {
+        "step": 2700,
+        "txt_bpc": 1.9498,
+        "per_acc": 100.0,
+        "ret_acc": 22.7,
+        "balanced_loss": 1.2232
+      },
+      {
+        "step": 3000,
+        "txt_bpc": 1.9454,
+        "per_acc": 100.0,
+        "ret_acc": 24.03,
+        "balanced_loss": 1.1969
+      }
+    ]
+  },
+  {
+    "variant": "MoSH_full",
+    "dataset": "enwik8",
+    "seq_len": 16384,
+    "period": 129,
+    "min_recall_dist": 256,
+    "seed": 0,
+    "steps": 3000,
+    "cfg_top_k": 4,
+    "active_heads": "5/8 (62.5%)",
+    "route_scale": 8.0,
+    "aux_weight": 0.001,
+    "router_type": "mlp64",
+    "loss_mode": "balanced",
+    "params_M": 2.263,
+    "router_params_K": 69.67,
+    "val_balanced_loss": 1.087,
+    "val_txt_bpc": 1.8404,
+    "val_per_acc": 100.0,
+    "val_ret_acc": 27.38,
+    "test_txt_bpc": 1.8434,
+    "test_per_acc": 100.0,
+    "test_ret_acc": 27.24,
+    "mean_exact_js_div": 0.63982,
+    "mean_exact_cmi_bits": 0.53151,
+    "mean_exact_js_excess": 0.55535,
+    "mean_exact_cmi_excess": 0.47798,
+    "mean_txt_per_exact_js_div": 0.59586,
+    "mean_txt_per_exact_cmi_bits": 0.47954,
+    "mean_txt_per_exact_js_excess": 0.54181,
+    "mean_txt_per_exact_cmi_excess": 0.43996,
+    "ms_per_step": 244.7,
+    "tokens_per_sec": 267822.4,
+    "peak_mem_MB": 3985.1,
+    "h8_cos_sim": 0.6356,
+    "ckpt_path": "/content/multimode_seq16384_out/checkpoints/ckpt_MoSH_full_s0_N16384.pt",
+    "dynamic_diag": {
+      "regime_routing_freq": [
+        [
+          [
+            0.429,
+            0.9961,
+            0.7434,
+            0.0648,
+            0.0042,
+            0.7626,
+            1.0
+          ],
+          [
+            0.7656,
+            0.9846,
+            0.0941,
+            0.5289,
+            0.0467,
+            0.5801,
+            1.0
+          ],
+          [
+            1.0,
+            0.0,
+            0.0,
+            1.0,
+            1.0,
+            0.0,
+            1.0
+          ]
+        ],
+        [
+          [
+            0.5906,
+            0.6326,
+            0.3661,
+            0.4222,
+            0.7634,
+            0.2308,
+            0.9943
+          ],
+          [
+            0.1528,
+            0.5178,
+            0.9207,
+            0.9807,
+            0.0561,
+            0.9998,
+            0.3722
+          ],
+          [
+            0.6704,
+            0.7425,
+            0.3043,
+            0.0224,
+            0.9985,
+            0.3044,
+            0.9576
+          ]
+        ],
+        [
+          [
+            0.7768,
+            0.9229,
+            0.1656,
+            0.4213,
+            0.0882,
+            0.6253,
+            0.9999
+          ],
+          [
+            0.5042,
+            0.8973,
+            0.0085,
+            0.1308,
+            1.0,
+            0.6011,
+            0.8581
+          ],
+          [
+            0.0177,
+            0.8185,
+            1.0,
+            1.0,
+            0.055,
+            0.2182,
+            0.8906
+          ]
+        ],
+        [
+          [
+            0.4955,
+            0.3078,
+            0.5609,
+            0.8057,
+            0.7392,
+            0.2529,
+            0.838
+          ],
+          [
+            0.7006,
+            0.808,
+            0.5605,
+            0.5796,
+            0.2931,
+            0.7979,
+            0.2604
+          ],
+          [
+            0.3152,
+            0.5728,
+            1.0,
+            0.0215,
+            0.3184,
+            0.7732,
+            0.9989
+          ]
+        ]
+      ],
+      "regime_norm_entropy": [
+        [
+          0.4552,
+          0.7152,
+          0.5428
+        ],
+        [
+          0.6957,
+          0.6785,
+          0.9463
+        ],
+        [
+          0.7359,
+          0.0782,
+          0.715
+        ],
+        [
+          0.8649,
+          0.8259,
+          0.7245
+        ]
+      ],
+      "exact_all": {
+        "js_raw_per_layer": [
+          0.20565,
+          0.86502,
+          0.98715,
+          0.50148
+        ],
+        "cmi_raw_per_layer": [
+          0.09854,
+          0.78576,
+          0.87451,
+          0.36721
+        ],
+        "js_null_per_layer": [
+          0.03173,
+          0.06617,
+          0.0922,
+          0.1478
+        ],
+        "cmi_null_per_layer": [
+          0.02311,
+          0.04045,
+          0.06383,
+          0.08672
+        ],
+        "js_excess_per_layer": [
+          0.17392,
+          0.79886,
+          0.89495,
+          0.35369
+        ],
+        "cmi_excess_per_layer": [
+          0.07543,
+          0.74531,
+          0.81068,
+          0.28049
+        ],
+        "mean_js_raw": 0.63982,
+        "mean_cmi_raw": 0.53151,
+        "mean_js_null": 0.08447,
+        "mean_cmi_null": 0.05353,
+        "mean_js_excess": 0.55535,
+        "mean_cmi_excess": 0.47798
+      },
+      "exact_txt_per": {
+        "js_raw_per_layer": [
+          0.01011,
+          0.92275,
+          0.99756,
+          0.45302
+        ],
+        "cmi_raw_per_layer": [
+          0.00914,
+          0.75869,
+          0.81384,
+          0.33651
+        ],
+        "js_null_per_layer": [
+          0.02547,
+          0.03679,
+          0.06642,
+          0.08752
+        ],
+        "cmi_null_per_layer": [
+          0.01969,
+          0.02713,
+          0.04978,
+          0.06172
+        ],
+        "js_excess_per_layer": [
+          -0.01535,
+          0.88596,
+          0.93114,
+          0.36551
+        ],
+        "cmi_excess_per_layer": [
+          -0.01055,
+          0.73156,
+          0.76406,
+          0.27479
+        ],
+        "mean_js_raw": 0.59586,
+        "mean_cmi_raw": 0.47954,
+        "mean_js_null": 0.05405,
+        "mean_cmi_null": 0.03958,
+        "mean_js_excess": 0.54181,
+        "mean_cmi_excess": 0.43996
+      },
+      "mean_exact_js_div": 0.63982,
+      "mean_exact_cmi_bits": 0.53151,
+      "mean_exact_js_excess": 0.55535,
+      "mean_exact_cmi_excess": 0.47798,
+      "mean_txt_per_exact_js_div": 0.59586,
+      "mean_txt_per_exact_cmi_bits": 0.47954,
+      "mean_txt_per_exact_js_excess": 0.54181,
+      "mean_txt_per_exact_cmi_excess": 0.43996
+    },
+    "val_curve": [
+      {
+        "step": 300,
+        "txt_bpc": 2.7227,
+        "per_acc": 100.0,
+        "ret_acc": 7.22,
+        "balanced_loss": 1.5638
+      },
+      {
+        "step": 600,
+        "txt_bpc": 2.2801,
+        "per_acc": 100.0,
+        "ret_acc": 6.51,
+        "balanced_loss": 1.4566
+      },
+      {
+        "step": 900,
+        "txt_bpc": 2.1177,
+        "per_acc": 100.0,
+        "ret_acc": 15.86,
+        "balanced_loss": 1.3738
+      },
+      {
+        "step": 1200,
+        "txt_bpc": 2.0301,
+        "per_acc": 100.0,
+        "ret_acc": 20.58,
+        "balanced_loss": 1.2714
+      },
+      {
+        "step": 1500,
+        "txt_bpc": 1.9777,
+        "per_acc": 100.0,
+        "ret_acc": 23.74,
+        "balanced_loss": 1.2221
+      },
+      {
+        "step": 1800,
+        "txt_bpc": 1.928,
+        "per_acc": 100.0,
+        "ret_acc": 24.97,
+        "balanced_loss": 1.181
+      },
+      {
+        "step": 2100,
+        "txt_bpc": 1.8969,
+        "per_acc": 100.0,
+        "ret_acc": 25.19,
+        "balanced_loss": 1.1453
+      },
+      {
+        "step": 2400,
+        "txt_bpc": 1.8698,
+        "per_acc": 100.0,
+        "ret_acc": 26.01,
+        "balanced_loss": 1.1182
+      },
+      {
+        "step": 2700,
+        "txt_bpc": 1.8573,
+        "per_acc": 100.0,
+        "ret_acc": 26.73,
+        "balanced_loss": 1.0938
+      },
+      {
+        "step": 3000,
+        "txt_bpc": 1.8477,
+        "per_acc": 100.0,
+        "ret_acc": 27.25,
+        "balanced_loss": 1.0849
+      }
+    ]
+  },
+  {
+    "variant": "MoSH_full",
+    "dataset": "enwik8",
+    "seq_len": 16384,
+    "period": 129,
+    "min_recall_dist": 256,
+    "seed": 1,
+    "steps": 3000,
+    "cfg_top_k": 4,
+    "active_heads": "5/8 (62.5%)",
+    "route_scale": 8.0,
+    "aux_weight": 0.001,
+    "router_type": "mlp64",
+    "loss_mode": "balanced",
+    "params_M": 2.263,
+    "router_params_K": 69.67,
+    "val_balanced_loss": 1.0917,
+    "val_txt_bpc": 1.8363,
+    "val_per_acc": 100.0,
+    "val_ret_acc": 26.52,
+    "test_txt_bpc": 1.8364,
+    "test_per_acc": 100.0,
+    "test_ret_acc": 26.5,
+    "mean_exact_js_div": 0.62444,
+    "mean_exact_cmi_bits": 0.53375,
+    "mean_exact_js_excess": 0.55164,
+    "mean_exact_cmi_excess": 0.48746,
+    "mean_txt_per_exact_js_div": 0.58658,
+    "mean_txt_per_exact_cmi_bits": 0.48495,
+    "mean_txt_per_exact_js_excess": 0.54057,
+    "mean_txt_per_exact_cmi_excess": 0.4511,
+    "ms_per_step": 244.73,
+    "tokens_per_sec": 267794.1,
+    "peak_mem_MB": 3985.1,
+    "h8_cos_sim": 0.4255,
+    "ckpt_path": "/content/multimode_seq16384_out/checkpoints/ckpt_MoSH_full_s1_N16384.pt",
+    "dynamic_diag": {
+      "regime_routing_freq": [
+        [
+          [
+            0.0187,
+            0.9844,
+            0.4114,
+            0.7213,
+            0.3483,
+            0.5159,
+            1.0
+          ],
+          [
+            0.0,
+            0.7815,
+            0.9372,
+            0.4363,
+            0.2972,
+            0.5477,
+            1.0
+          ],
+          [
+            1.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            1.0,
+            1.0
+          ]
+        ],
+        [
+          [
+            0.8897,
+            0.3711,
+            0.7007,
+            0.5687,
+            0.4619,
+            0.008,
+            1.0
+          ],
+          [
+            0.5312,
+            0.0009,
+            0.7506,
+            0.6092,
+            0.6026,
+            1.0,
+            0.5055
+          ],
+          [
+            1.0,
+            1.0,
+            0.6645,
+            0.1162,
+            0.1087,
+            0.1957,
+            0.9149
+          ]
+        ],
+        [
+          [
+            0.1786,
+            0.6183,
+            0.5485,
+            0.9712,
+            0.3577,
+            0.3369,
+            0.9889
+          ],
+          [
+            0.9594,
+            0.3455,
+            0.6292,
+            0.1284,
+            0.7814,
+            0.9068,
+            0.2493
+          ],
+          [
+            0.0013,
+            0.8276,
+            0.6968,
+            0.9206,
+            0.3727,
+            0.181,
+            1.0
+          ]
+        ],
+        [
+          [
+            0.4322,
+            0.6342,
+            0.9106,
+            0.4049,
+            0.4594,
+            0.2609,
+            0.8977
+          ],
+          [
+            0.6709,
+            0.4162,
+            0.2061,
+            0.9211,
+            0.6957,
+            0.905,
+            0.185
+          ],
+          [
+            0.5519,
+            0.866,
+            1.0,
+            0.4457,
+            0.0701,
+            0.0662,
+            1.0
+          ]
+        ]
+      ],
+      "regime_norm_entropy": [
+        [
+          0.4936,
+          0.6678,
+          0.789
+        ],
+        [
+          0.7043,
+          0.0972,
+          0.2448
+        ],
+        [
+          0.722,
+          0.867,
+          0.8182
+        ],
+        [
+          0.8082,
+          0.8722,
+          0.4091
+        ]
+      ],
+      "exact_all": {
+        "js_raw_per_layer": [
+          0.19987,
+          0.99805,
+          0.67935,
+          0.62049
+        ],
+        "cmi_raw_per_layer": [
+          0.0917,
+          0.8972,
+          0.62606,
+          0.52006
+        ],
+        "js_null_per_layer": [
+          0.02908,
+          0.04796,
+          0.09941,
+          0.11474
+        ],
+        "cmi_null_per_layer": [
+          0.02127,
+          0.03084,
+          0.06464,
+          0.06843
+        ],
+        "js_excess_per_layer": [
+          0.17079,
+          0.95009,
+          0.57993,
+          0.50575
+        ],
+        "cmi_excess_per_layer": [
+          0.07043,
+          0.86636,
+          0.56142,
+          0.45163
+        ],
+        "mean_js_raw": 0.62444,
+        "mean_cmi_raw": 0.53375,
+        "mean_js_null": 0.0728,
+        "mean_cmi_null": 0.0463,
+        "mean_js_excess": 0.55164,
+        "mean_cmi_excess": 0.48746
+      },
+      "exact_txt_per": {
+        "js_raw_per_layer": [
+          0.00269,
+          0.99757,
+          0.73547,
+          0.61058
+        ],
+        "cmi_raw_per_layer": [
+          0.00177,
+          0.81435,
+          0.62188,
+          0.5018
+        ],
+        "js_null_per_layer": [
+          0.02331,
+          0.02827,
+          0.06618,
+          0.06627
+        ],
+        "cmi_null_per_layer": [
+          0.01812,
+          0.02141,
+          0.04815,
+          0.04771
+        ],
+        "js_excess_per_layer": [
+          -0.02062,
+          0.9693,
+          0.66929,
+          0.54431
+        ],
+        "cmi_excess_per_layer": [
+          -0.01635,
+          0.79294,
+          0.57373,
+          0.45409
+        ],
+        "mean_js_raw": 0.58658,
+        "mean_cmi_raw": 0.48495,
+        "mean_js_null": 0.04601,
+        "mean_cmi_null": 0.03385,
+        "mean_js_excess": 0.54057,
+        "mean_cmi_excess": 0.4511
+      },
+      "mean_exact_js_div": 0.62444,
+      "mean_exact_cmi_bits": 0.53375,
+      "mean_exact_js_excess": 0.55164,
+      "mean_exact_cmi_excess": 0.48746,
+      "mean_txt_per_exact_js_div": 0.58658,
+      "mean_txt_per_exact_cmi_bits": 0.48495,
+      "mean_txt_per_exact_js_excess": 0.54057,
+      "mean_txt_per_exact_cmi_excess": 0.4511
+    },
+    "val_curve": [
+      {
+        "step": 300,
+        "txt_bpc": 2.6836,
+        "per_acc": 100.0,
+        "ret_acc": 7.08,
+        "balanced_loss": 1.5507
+      },
+      {
+        "step": 600,
+        "txt_bpc": 2.2339,
+        "per_acc": 99.98,
+        "ret_acc": 9.44,
+        "balanced_loss": 1.4291
+      },
+      {
+        "step": 900,
+        "txt_bpc": 2.0944,
+        "per_acc": 100.0,
+        "ret_acc": 19.53,
+        "balanced_loss": 1.2953
+      },
+      {
+        "step": 1200,
+        "txt_bpc": 2.0249,
+        "per_acc": 99.99,
+        "ret_acc": 23.61,
+        "balanced_loss": 1.2305
+      },
+      {
+        "step": 1500,
+        "txt_bpc": 1.9734,
+        "per_acc": 100.0,
+        "ret_acc": 23.76,
+        "balanced_loss": 1.1871
+      },
+      {
+        "step": 1800,
+        "txt_bpc": 1.9325,
+        "per_acc": 100.0,
+        "ret_acc": 24.73,
+        "balanced_loss": 1.1542
+      },
+      {
+        "step": 2100,
+        "txt_bpc": 1.8948,
+        "per_acc": 100.0,
+        "ret_acc": 24.96,
+        "balanced_loss": 1.129
+      },
+      {
+        "step": 2400,
+        "txt_bpc": 1.8699,
+        "per_acc": 100.0,
+        "ret_acc": 25.72,
+        "balanced_loss": 1.1123
+      },
+      {
+        "step": 2700,
+        "txt_bpc": 1.8542,
+        "per_acc": 100.0,
+        "ret_acc": 25.68,
+        "balanced_loss": 1.1021
+      },
+      {
+        "step": 3000,
+        "txt_bpc": 1.8462,
+        "per_acc": 100.0,
+        "ret_acc": 26.58,
+        "balanced_loss": 1.0931
+      }
+    ]
+  }
+]

@@ -19,16 +19,28 @@ pip install -r requirements.txt
 ├── README.md
 ├── LICENSE
 ├── requirements.txt
-├── results/                                      # Raw per-seed CSV and JSON logs
-│   ├── p0_4k_l4_bf16_rope_results.csv
-│   ├── p0_4k_l4_bf16_rope_details.json
-│   ├── p0_4k_l4_bf16_learned_results.csv
-│   ├── p0_4k_l4_bf16_learned_details.json
-│   ├── p1_pool16_4k_rope_results.csv
-│   ├── p1_pool16_4k_rope_details.json
-│   ├── p2_amp_scale_5seed_4k_rope_results.csv
-│   ├── p2_amp_scale_5seed_4k_rope_details.json
-│   └── p2_amp_scale_5seed_paired_stats.csv
+├── results/                                      # Per-seed CSV/JSON results and aggregate timing tables
+│   ├── p0_4k_l4_bf16_rope_results.csv / _details.json
+│   ├── p0_4k_l4_bf16_learned_results.csv / _details.json
+│   ├── p1_pool16_4k_rope_results.csv / _details.json
+│   ├── p2_amp_scale_5seed_4k_rope_results.csv / _details.json
+│   ├── p2_amp_scale_5seed_paired_stats.csv
+│   ├── a1_16k_l4_bf16_rope_results.csv / _details.json
+│   ├── a4_4k_l4_bf16_learned_longformer_results.csv / _details.json
+│   ├── a2_infer_prefill_bench.csv              # prefill timing (mean over timed iterations)
+│   ├── a2_train_latency_match.csv              # pure training-step timing (eval excluded)
+│   ├── a2_theoretical_flops.csv                # FLOPs ledger (all-head + ideal bounds)
+│   ├── a2_pareto_16k_l4_bf16_rope_results.csv / _details.json / .log
+│   ├── a2_bench_l4_bf16.log                    # latency-benchmark console log
+│   ├── seq32_main_results.csv / seq32_main_routing_stats.json
+│   ├── seq32_routing_diag_seed42.json
+│   ├── seq32_static_role_results.csv / _details.json
+│   ├── seq32_disentangle_v2_results.csv / _details.json
+│   ├── multimode_16k_results.csv / _details.json
+│   ├── multimode_16k_causal_intervention_results.csv / .json
+│   ├── b2_probe_medium_16k_results.csv / _details.json
+│   ├── b2_probe_easy_16k_results.csv / _details.json
+│   └── b2_full_easy_16k_results.csv / _details.json
 └── MoSH_最终实验脚本/                            # Core training, diagnostic, and profiling scripts
     ├── run_p2_amp_scale_5seed.py                 # Suite 1 (P2): 5-seed paired K-scan + H=8 scaling
     ├── run_a1_lm_16k.py                          # Suite 2 (P0 / 16K): 4K learned-pos vs RoPE & 16K crossover
@@ -108,8 +120,18 @@ python run_p1_pool16_iso_active.py \
 
 ### Suite 4: Cross-Length Latency, FLOPs & 16K Pareto Frontier (L4 BF16)
 ```bash
-python run_a2_eff_pareto.py --out_dir out_a2_eff_pareto
+# 1) FLOPs ledger (no GPU needed)
+python run_a2_eff_pareto.py --mode flops_only --out_dir out_a2_eff_pareto
+
+# 2) Prefill/training latency benchmarks for 4K and 16K
+python run_a2_eff_pareto.py --mode bench_infer --seq_lens 4096 16384 --pos_type auto --out_dir out_a2_eff_pareto
+
+# 3) 16K scaled-dense Pareto runs (reproduces the Dense_L3_d256 / Dense_L4_d192 14.45 ms prefill values in Table 7)
+python run_a2_eff_pareto.py --mode train_pareto --dataset enwik8 --seq_len 16384 --pos_type rope \
+  --steps 3000 --batch_size 4 --grad_accum 1 \
+  --pareto_configs Dense_L2_d256 Dense_L3_d256 Dense_L4_d192 --seeds 0 1 --out_dir out_a2_pareto_16k
 ```
+Table 7 timing results are included as per-seed aggregate CSV/JSON and console logs in `results/` (means over timed iterations); they are not raw per-iteration traces and can be regenerated with the commands above.
 
 ### Suite 5: `seq32` Positional Disentanglement & 16K Multi-Mode Causal Interventions
 ```bash
