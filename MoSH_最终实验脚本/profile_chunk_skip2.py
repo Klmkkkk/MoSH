@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 import sys, torch
-sys.path.insert(0, "/content")
+import os; sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import run_long_lm_mosh_chunk_skip as m
 
 dev = "cuda"
