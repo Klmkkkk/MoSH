@@ -31,7 +31,7 @@ MoSH 长序列多模式混合任务实验脚本（Multi-Mode Mixed-Regime Benchm
        - 在精确位置口径下，纯位置表 `S3_static_pos` 理论与实测均严格为 0.00000；同时在每个精确位置 t 内做跨样本置换检验，
          报告扣除有限样本上偏后的净增量 `excess_js_div` 与 `excess_cmi_bits`，并在汇总阶段直接打印 `MoSH_full − S3_static_pos`。
 
-Colab L4 (24GB, PyTorch 2.6~2.14+) 推荐执行命令：
+NVIDIA L4 (24GB, PyTorch 2.6~2.14+) 推荐执行命令：
   # 1) 全量自检：零窗口泄露 + 精确 128 步幅 + I(PosBin;Regime) + 非零输入 alpha 对齐 + S3 精确位置零检验 + 严格因果
   python run_multimode_long_mosh.py --verify_all --seq_len 16384
 
