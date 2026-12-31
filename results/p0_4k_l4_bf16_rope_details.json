@@ -1,0 +1,770 @@
+[
+  {
+    "variant": "B1_dense",
+    "dataset": "enwik8",
+    "seq_len": 4096,
+    "pos_type": "rope",
+    "seed": 0,
+    "steps": 3000,
+    "batch_size": 8,
+    "grad_accum": 2,
+    "lr": 0.0006,
+    "router_type": "none",
+    "top_k": 8,
+    "route_scale": 1.0,
+    "aux_weight": 0.0,
+    "params_M": 2.17,
+    "val_bpc": 1.5784,
+    "test_bpc": 1.5488,
+    "ms_per_step": 133.63,
+    "tokens_per_sec": 490439.5,
+    "peak_mem_MB": 1252.3,
+    "ckpt_path": "",
+    "val_curve": [
+      {
+        "step": 300,
+        "val_bpc": 2.8546
+      },
+      {
+        "step": 600,
+        "val_bpc": 2.2109
+      },
+      {
+        "step": 900,
+        "val_bpc": 1.9915
+      },
+      {
+        "step": 1200,
+        "val_bpc": 1.8079
+      },
+      {
+        "step": 1500,
+        "val_bpc": 1.714
+      },
+      {
+        "step": 1800,
+        "val_bpc": 1.6568
+      },
+      {
+        "step": 2100,
+        "val_bpc": 1.6235
+      },
+      {
+        "step": 2400,
+        "val_bpc": 1.5933
+      },
+      {
+        "step": 2700,
+        "val_bpc": 1.5762
+      },
+      {
+        "step": 3000,
+        "val_bpc": 1.5643
+      }
+    ]
+  },
+  {
+    "variant": "B1_dense",
+    "dataset": "enwik8",
+    "seq_len": 4096,
+    "pos_type": "rope",
+    "seed": 1,
+    "steps": 3000,
+    "batch_size": 8,
+    "grad_accum": 2,
+    "lr": 0.0006,
+    "router_type": "none",
+    "top_k": 8,
+    "route_scale": 1.0,
+    "aux_weight": 0.0,
+    "params_M": 2.17,
+    "val_bpc": 1.5683,
+    "test_bpc": 1.5393,
+    "ms_per_step": 133.77,
+    "tokens_per_sec": 489931.3,
+    "peak_mem_MB": 1252.3,
+    "ckpt_path": "",
+    "val_curve": [
+      {
+        "step": 300,
+        "val_bpc": 2.8132
+      },
+      {
+        "step": 600,
+        "val_bpc": 2.2188
+      },
+      {
+        "step": 900,
+        "val_bpc": 1.9773
+      },
+      {
+        "step": 1200,
+        "val_bpc": 1.791
+      },
+      {
+        "step": 1500,
+        "val_bpc": 1.7104
+      },
+      {
+        "step": 1800,
+        "val_bpc": 1.6553
+      },
+      {
+        "step": 2100,
+        "val_bpc": 1.6145
+      },
+      {
+        "step": 2400,
+        "val_bpc": 1.5838
+      },
+      {
+        "step": 2700,
+        "val_bpc": 1.5698
+      },
+      {
+        "step": 3000,
+        "val_bpc": 1.5596
+      }
+    ]
+  },
+  {
+    "variant": "B1_dense",
+    "dataset": "enwik8",
+    "seq_len": 4096,
+    "pos_type": "rope",
+    "seed": 2,
+    "steps": 3000,
+    "batch_size": 8,
+    "grad_accum": 2,
+    "lr": 0.0006,
+    "router_type": "none",
+    "top_k": 8,
+    "route_scale": 1.0,
+    "aux_weight": 0.0,
+    "params_M": 2.17,
+    "val_bpc": 1.5622,
+    "test_bpc": 1.5258,
+    "ms_per_step": 133.82,
+    "tokens_per_sec": 489738.3,
+    "peak_mem_MB": 1252.3,
+    "ckpt_path": "",
+    "val_curve": [
+      {
+        "step": 300,
+        "val_bpc": 2.8282
+      },
+      {
+        "step": 600,
+        "val_bpc": 2.2257
+      },
+      {
+        "step": 900,
+        "val_bpc": 2.0127
+      },
+      {
+        "step": 1200,
+        "val_bpc": 1.805
+      },
+      {
+        "step": 1500,
+        "val_bpc": 1.7015
+      },
+      {
+        "step": 1800,
+        "val_bpc": 1.65
+      },
+      {
+        "step": 2100,
+        "val_bpc": 1.6135
+      },
+      {
+        "step": 2400,
+        "val_bpc": 1.584
+      },
+      {
+        "step": 2700,
+        "val_bpc": 1.5655
+      },
+      {
+        "step": 3000,
+        "val_bpc": 1.5563
+      }
+    ]
+  },
+  {
+    "variant": "B5_no_routing",
+    "dataset": "enwik8",
+    "seq_len": 4096,
+    "pos_type": "rope",
+    "seed": 0,
+    "steps": 3000,
+    "batch_size": 8,
+    "grad_accum": 2,
+    "lr": 0.0006,
+    "router_type": "none",
+    "top_k": 8,
+    "route_scale": 1.0,
+    "aux_weight": 0.0,
+    "params_M": 2.17,
+    "val_bpc": 1.6567,
+    "test_bpc": 1.6406,
+    "ms_per_step": 125.74,
+    "tokens_per_sec": 521208.2,
+    "peak_mem_MB": 1572.6,
+    "ckpt_path": "",
+    "val_curve": [
+      {
+        "step": 300,
+        "val_bpc": 2.4945
+      },
+      {
+        "step": 600,
+        "val_bpc": 2.1072
+      },
+      {
+        "step": 900,
+        "val_bpc": 1.962
+      },
+      {
+        "step": 1200,
+        "val_bpc": 1.8667
+      },
+      {
+        "step": 1500,
+        "val_bpc": 1.7691
+      },
+      {
+        "step": 1800,
+        "val_bpc": 1.7136
+      },
+      {
+        "step": 2100,
+        "val_bpc": 1.675
+      },
+      {
+        "step": 2400,
+        "val_bpc": 1.6438
+      },
+      {
+        "step": 2700,
+        "val_bpc": 1.6273
+      },
+      {
+        "step": 3000,
+        "val_bpc": 1.6157
+      }
+    ]
+  },
+  {
+    "variant": "B5_no_routing",
+    "dataset": "enwik8",
+    "seq_len": 4096,
+    "pos_type": "rope",
+    "seed": 1,
+    "steps": 3000,
+    "batch_size": 8,
+    "grad_accum": 2,
+    "lr": 0.0006,
+    "router_type": "none",
+    "top_k": 8,
+    "route_scale": 1.0,
+    "aux_weight": 0.0,
+    "params_M": 2.17,
+    "val_bpc": 1.6358,
+    "test_bpc": 1.6135,
+    "ms_per_step": 125.74,
+    "tokens_per_sec": 521203.6,
+    "peak_mem_MB": 1572.6,
+    "ckpt_path": "",
+    "val_curve": [
+      {
+        "step": 300,
+        "val_bpc": 2.4918
+      },
+      {
+        "step": 600,
+        "val_bpc": 2.1111
+      },
+      {
+        "step": 900,
+        "val_bpc": 1.9554
+      },
+      {
+        "step": 1200,
+        "val_bpc": 1.8447
+      },
+      {
+        "step": 1500,
+        "val_bpc": 1.7616
+      },
+      {
+        "step": 1800,
+        "val_bpc": 1.7073
+      },
+      {
+        "step": 2100,
+        "val_bpc": 1.6661
+      },
+      {
+        "step": 2400,
+        "val_bpc": 1.6392
+      },
+      {
+        "step": 2700,
+        "val_bpc": 1.6205
+      },
+      {
+        "step": 3000,
+        "val_bpc": 1.6113
+      }
+    ]
+  },
+  {
+    "variant": "B5_no_routing",
+    "dataset": "enwik8",
+    "seq_len": 4096,
+    "pos_type": "rope",
+    "seed": 2,
+    "steps": 3000,
+    "batch_size": 8,
+    "grad_accum": 2,
+    "lr": 0.0006,
+    "router_type": "none",
+    "top_k": 8,
+    "route_scale": 1.0,
+    "aux_weight": 0.0,
+    "params_M": 2.17,
+    "val_bpc": 1.6497,
+    "test_bpc": 1.6332,
+    "ms_per_step": 125.76,
+    "tokens_per_sec": 521121.5,
+    "peak_mem_MB": 1572.6,
+    "ckpt_path": "",
+    "val_curve": [
+      {
+        "step": 300,
+        "val_bpc": 2.4984
+      },
+      {
+        "step": 600,
+        "val_bpc": 2.1269
+      },
+      {
+        "step": 900,
+        "val_bpc": 1.9788
+      },
+      {
+        "step": 1200,
+        "val_bpc": 1.859
+      },
+      {
+        "step": 1500,
+        "val_bpc": 1.7651
+      },
+      {
+        "step": 1800,
+        "val_bpc": 1.7061
+      },
+      {
+        "step": 2100,
+        "val_bpc": 1.6753
+      },
+      {
+        "step": 2400,
+        "val_bpc": 1.6407
+      },
+      {
+        "step": 2700,
+        "val_bpc": 1.6232
+      },
+      {
+        "step": 3000,
+        "val_bpc": 1.6112
+      }
+    ]
+  },
+  {
+    "variant": "Longformer_ar",
+    "dataset": "enwik8",
+    "seq_len": 4096,
+    "pos_type": "rope",
+    "seed": 0,
+    "steps": 3000,
+    "batch_size": 8,
+    "grad_accum": 2,
+    "lr": 0.0006,
+    "router_type": "none",
+    "top_k": 8,
+    "route_scale": 1.0,
+    "aux_weight": 0.0,
+    "params_M": 2.17,
+    "val_bpc": 1.6065,
+    "test_bpc": 1.584,
+    "ms_per_step": 128.83,
+    "tokens_per_sec": 508688.9,
+    "peak_mem_MB": 1658.2,
+    "ckpt_path": "",
+    "val_curve": [
+      {
+        "step": 300,
+        "val_bpc": 2.5258
+      },
+      {
+        "step": 600,
+        "val_bpc": 2.1089
+      },
+      {
+        "step": 900,
+        "val_bpc": 1.9077
+      },
+      {
+        "step": 1200,
+        "val_bpc": 1.8002
+      },
+      {
+        "step": 1500,
+        "val_bpc": 1.727
+      },
+      {
+        "step": 1800,
+        "val_bpc": 1.6726
+      },
+      {
+        "step": 2100,
+        "val_bpc": 1.6371
+      },
+      {
+        "step": 2400,
+        "val_bpc": 1.6102
+      },
+      {
+        "step": 2700,
+        "val_bpc": 1.5935
+      },
+      {
+        "step": 3000,
+        "val_bpc": 1.5807
+      }
+    ]
+  },
+  {
+    "variant": "Longformer_ar",
+    "dataset": "enwik8",
+    "seq_len": 4096,
+    "pos_type": "rope",
+    "seed": 1,
+    "steps": 3000,
+    "batch_size": 8,
+    "grad_accum": 2,
+    "lr": 0.0006,
+    "router_type": "none",
+    "top_k": 8,
+    "route_scale": 1.0,
+    "aux_weight": 0.0,
+    "params_M": 2.17,
+    "val_bpc": 1.5922,
+    "test_bpc": 1.5631,
+    "ms_per_step": 128.77,
+    "tokens_per_sec": 508953.7,
+    "peak_mem_MB": 1658.2,
+    "ckpt_path": "",
+    "val_curve": [
+      {
+        "step": 300,
+        "val_bpc": 2.4836
+      },
+      {
+        "step": 600,
+        "val_bpc": 2.094
+      },
+      {
+        "step": 900,
+        "val_bpc": 1.921
+      },
+      {
+        "step": 1200,
+        "val_bpc": 1.7853
+      },
+      {
+        "step": 1500,
+        "val_bpc": 1.7112
+      },
+      {
+        "step": 1800,
+        "val_bpc": 1.661
+      },
+      {
+        "step": 2100,
+        "val_bpc": 1.6229
+      },
+      {
+        "step": 2400,
+        "val_bpc": 1.5978
+      },
+      {
+        "step": 2700,
+        "val_bpc": 1.5825
+      },
+      {
+        "step": 3000,
+        "val_bpc": 1.5737
+      }
+    ]
+  },
+  {
+    "variant": "Longformer_ar",
+    "dataset": "enwik8",
+    "seq_len": 4096,
+    "pos_type": "rope",
+    "seed": 2,
+    "steps": 3000,
+    "batch_size": 8,
+    "grad_accum": 2,
+    "lr": 0.0006,
+    "router_type": "none",
+    "top_k": 8,
+    "route_scale": 1.0,
+    "aux_weight": 0.0,
+    "params_M": 2.17,
+    "val_bpc": 1.5829,
+    "test_bpc": 1.5521,
+    "ms_per_step": 128.74,
+    "tokens_per_sec": 509062.0,
+    "peak_mem_MB": 1658.2,
+    "ckpt_path": "",
+    "val_curve": [
+      {
+        "step": 300,
+        "val_bpc": 2.5035
+      },
+      {
+        "step": 600,
+        "val_bpc": 2.1035
+      },
+      {
+        "step": 900,
+        "val_bpc": 1.8658
+      },
+      {
+        "step": 1200,
+        "val_bpc": 1.7612
+      },
+      {
+        "step": 1500,
+        "val_bpc": 1.6974
+      },
+      {
+        "step": 1800,
+        "val_bpc": 1.6488
+      },
+      {
+        "step": 2100,
+        "val_bpc": 1.6216
+      },
+      {
+        "step": 2400,
+        "val_bpc": 1.5935
+      },
+      {
+        "step": 2700,
+        "val_bpc": 1.5728
+      },
+      {
+        "step": 3000,
+        "val_bpc": 1.5651
+      }
+    ]
+  },
+  {
+    "variant": "Longformer_fixed",
+    "dataset": "enwik8",
+    "seq_len": 4096,
+    "pos_type": "rope",
+    "seed": 0,
+    "steps": 3000,
+    "batch_size": 8,
+    "grad_accum": 2,
+    "lr": 0.0006,
+    "router_type": "none",
+    "top_k": 8,
+    "route_scale": 1.0,
+    "aux_weight": 0.0,
+    "params_M": 2.17,
+    "val_bpc": 1.679,
+    "test_bpc": 1.672,
+    "ms_per_step": 127.48,
+    "tokens_per_sec": 514076.0,
+    "peak_mem_MB": 1644.0,
+    "ckpt_path": "",
+    "val_curve": [
+      {
+        "step": 300,
+        "val_bpc": 2.5661
+      },
+      {
+        "step": 600,
+        "val_bpc": 2.1261
+      },
+      {
+        "step": 900,
+        "val_bpc": 1.9702
+      },
+      {
+        "step": 1200,
+        "val_bpc": 1.8845
+      },
+      {
+        "step": 1500,
+        "val_bpc": 1.7939
+      },
+      {
+        "step": 1800,
+        "val_bpc": 1.729
+      },
+      {
+        "step": 2100,
+        "val_bpc": 1.6896
+      },
+      {
+        "step": 2400,
+        "val_bpc": 1.657
+      },
+      {
+        "step": 2700,
+        "val_bpc": 1.6391
+      },
+      {
+        "step": 3000,
+        "val_bpc": 1.6275
+      }
+    ]
+  },
+  {
+    "variant": "Longformer_fixed",
+    "dataset": "enwik8",
+    "seq_len": 4096,
+    "pos_type": "rope",
+    "seed": 1,
+    "steps": 3000,
+    "batch_size": 8,
+    "grad_accum": 2,
+    "lr": 0.0006,
+    "router_type": "none",
+    "top_k": 8,
+    "route_scale": 1.0,
+    "aux_weight": 0.0,
+    "params_M": 2.17,
+    "val_bpc": 1.6479,
+    "test_bpc": 1.6288,
+    "ms_per_step": 127.54,
+    "tokens_per_sec": 513853.5,
+    "peak_mem_MB": 1644.0,
+    "ckpt_path": "",
+    "val_curve": [
+      {
+        "step": 300,
+        "val_bpc": 2.5051
+      },
+      {
+        "step": 600,
+        "val_bpc": 2.1068
+      },
+      {
+        "step": 900,
+        "val_bpc": 1.9424
+      },
+      {
+        "step": 1200,
+        "val_bpc": 1.8177
+      },
+      {
+        "step": 1500,
+        "val_bpc": 1.749
+      },
+      {
+        "step": 1800,
+        "val_bpc": 1.6959
+      },
+      {
+        "step": 2100,
+        "val_bpc": 1.6641
+      },
+      {
+        "step": 2400,
+        "val_bpc": 1.6344
+      },
+      {
+        "step": 2700,
+        "val_bpc": 1.6199
+      },
+      {
+        "step": 3000,
+        "val_bpc": 1.611
+      }
+    ]
+  },
+  {
+    "variant": "Longformer_fixed",
+    "dataset": "enwik8",
+    "seq_len": 4096,
+    "pos_type": "rope",
+    "seed": 2,
+    "steps": 3000,
+    "batch_size": 8,
+    "grad_accum": 2,
+    "lr": 0.0006,
+    "router_type": "none",
+    "top_k": 8,
+    "route_scale": 1.0,
+    "aux_weight": 0.0,
+    "params_M": 2.17,
+    "val_bpc": 1.6583,
+    "test_bpc": 1.6349,
+    "ms_per_step": 127.54,
+    "tokens_per_sec": 513854.7,
+    "peak_mem_MB": 1644.0,
+    "ckpt_path": "",
+    "val_curve": [
+      {
+        "step": 300,
+        "val_bpc": 2.5429
+      },
+      {
+        "step": 600,
+        "val_bpc": 2.1228
+      },
+      {
+        "step": 900,
+        "val_bpc": 1.9738
+      },
+      {
+        "step": 1200,
+        "val_bpc": 1.8315
+      },
+      {
+        "step": 1500,
+        "val_bpc": 1.7649
+      },
+      {
+        "step": 1800,
+        "val_bpc": 1.7085
+      },
+      {
+        "step": 2100,
+        "val_bpc": 1.6817
+      },
+      {
+        "step": 2400,
+        "val_bpc": 1.651
+      },
+      {
+        "step": 2700,
+        "val_bpc": 1.6298
+      },
+      {
+        "step": 3000,
+        "val_bpc": 1.6198
+      }
+    ]
+  }
+]

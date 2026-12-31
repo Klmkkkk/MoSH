@@ -1,0 +1,7 @@
+variant,dataset,seq_len,pos_type,seed,steps,batch_size,grad_accum,lr,router_type,top_k,route_scale,aux_weight,params_M,val_bpc,test_bpc,ms_per_step,tokens_per_sec,peak_mem_MB,ckpt_path
+B1_dense,enwik8,4096,learned,0,3000,8,2,0.0006,none,8,1.0,0.0,3.219,1.9251,1.8755,117.39,558267.4,1127.3,
+B1_dense,enwik8,4096,learned,1,3000,8,2,0.0006,none,8,1.0,0.0,3.219,1.9105,1.8582,117.34,558516.3,1128.3,
+B1_dense,enwik8,4096,learned,2,3000,8,2,0.0006,none,8,1.0,0.0,3.219,1.9398,1.8861,117.37,558362.2,1128.3,
+B5_no_routing,enwik8,4096,learned,0,3000,8,2,0.0006,none,8,1.0,0.0,3.219,1.6638,1.631,110.48,593179.2,1447.5,
+B5_no_routing,enwik8,4096,learned,1,3000,8,2,0.0006,none,8,1.0,0.0,3.219,1.6583,1.6257,110.46,593310.3,1447.5,
+B5_no_routing,enwik8,4096,learned,2,3000,8,2,0.0006,none,8,1.0,0.0,3.219,1.6657,1.6351,110.49,593146.1,1447.5,
