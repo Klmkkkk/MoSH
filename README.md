@@ -41,7 +41,7 @@ pip install -r requirements.txt
 │   ├── b2_probe_medium_16k_results.csv / _details.json
 │   ├── b2_probe_easy_16k_results.csv / _details.json
 │   └── b2_full_easy_16k_results.csv / _details.json
-└── MoSH_最终实验脚本/                            # Core training, diagnostic, and profiling scripts
+└── scripts/                            # Core training, diagnostic, and profiling scripts
     ├── run_p2_amp_scale_5seed.py                 # Suite 1 (P2): 5-seed paired K-scan + H=8 scaling
     ├── run_a1_lm_16k.py                          # Suite 2 (P0 / 16K): 4K learned-pos vs RoPE & 16K crossover
     ├── run_p1_pool16_iso_active.py               # Suite 3 (P1): 16-head iso-active-FLOPs & iso-param controls
@@ -67,7 +67,7 @@ Language modeling suites use standard byte-level `enwik8` (and `text8` for cross
 
 Before running training suites, verify causal zero-leakage, dilated-window numerical equivalence ($<10^{-5}$), and exact $H$-scaling:
 ```bash
-cd "MoSH_最终实验脚本"
+cd "scripts"
 python run_a1_lm_16k.py --verify_all
 python run_p1_pool16_iso_active.py --verify_all
 python run_p2_amp_scale_5seed.py --verify_all
