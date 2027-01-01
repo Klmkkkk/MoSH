@@ -1,0 +1,4 @@
+variant,n_seeds,params_m,val_ppl_mean,val_ppl_sd,test_ppl_mean,test_ppl_sd,val_nll_mean,test_nll_mean,ms_per_step,peak_mem_mb
+B5_no_routing,3,63.5366,40.2635,0.0989,36.2285,0.2200,3.69544,3.58983,1068.4,7344
+B5_k8_unscaled,3,63.9369,40.8063,0.1524,36.7938,0.1088,3.70883,3.60533,938.3,9304
+B5_k8_scaled,3,63.9369,38.6181,0.2397,34.7227,0.1219,3.65371,3.54739,939.4,9299
