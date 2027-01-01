@@ -147,6 +147,22 @@ python run_multimode_causal_patch.py --model_script run_multimode_16k.py
 python run_multimode_b2_ret_calib_v2.py
 ```
 
+### Suite 6: 63.5M Subword WikiText-103 Transfer Verification (L4 BF16)
+- **Script:** `scripts/run_p2_subword_63m.py`
+- **Configuration:** 12-layer 63.5M-parameter GPT-2 BPE subword Transformer (`d_model=512`, `H=8`, `D_h=64`, `d_ff=2048`, RoPE, `seq_len=1024`, WikiText-103, 3,000 steps, 98.3M tokens/run, paired seeds 0–2, NVIDIA L4 BF16)
+- **Key Results (3-seed paired):**
+  - `B5_no_routing`: Val PPL 40.26 ± 0.10, Test PPL 36.23 ± 0.22
+  - `B5_k8_unscaled`: Val PPL 40.81 ± 0.15, Test PPL 36.79 ± 0.11
+  - `B5_k8_scaled`: Val PPL 38.62 ± 0.24, Test PPL 34.72 ± 0.12 (-2.19 Val / -2.07 Test PPL vs. unscaled, p <= 0.0024; -1.65 Val / -1.51 Test PPL vs. static, p <= 0.0040, 3/3 seeds, +0.63% router params)
+- **Result Files:**
+  - `results/results_subword_63m.json`
+  - `results/summary_subword_63m_variants.csv`
+  - `results/summary_subword_63m_paired_stats.csv`
+
+```bash
+python scripts/run_p2_subword_63m.py --verify_all --seeds 0,1,2 --steps 3000 --out_dir results
+```
+
 ## License
 
 Released under the MIT License (see `LICENSE`).
