@@ -10,7 +10,8 @@
       "variants": [
         "B5_no_routing",
         "B5_k8_unscaled",
-        "B5_k8_scaled"
+        "B5_k8_scaled",
+        "B1_dense"
       ],
       "seeds": [
         0,
@@ -181,6 +182,54 @@
       "val_norm_ent": 0.8408548732598622,
       "ms_per_step": 936.5468960022554,
       "peak_mem_mb": 9302.33740234375,
+      "tokens_seen": 98304000
+    },
+    {
+      "variant": "B1_dense",
+      "seed": 0,
+      "params_m": 63.5366,
+      "val_nll": 3.592142079025507,
+      "val_ppl": 36.31177536999098,
+      "val_bpt": 5.18236556357867,
+      "test_nll": 3.4919887483119965,
+      "test_ppl": 32.85121558356845,
+      "test_bpt": 5.037874850029776,
+      "best_val_nll": 3.5473044753074645,
+      "val_norm_ent": NaN,
+      "ms_per_step": 846.1606440000651,
+      "peak_mem_mb": 8579.7080078125,
+      "tokens_seen": 98304000
+    },
+    {
+      "variant": "B1_dense",
+      "seed": 1,
+      "params_m": 63.5366,
+      "val_nll": 3.612383257597685,
+      "val_ppl": 37.0542575065511,
+      "val_bpt": 5.211567411526499,
+      "test_nll": 3.5002843253314495,
+      "test_ppl": 33.124868859214814,
+      "test_bpt": 5.049842837857053,
+      "best_val_nll": 3.5686532974243166,
+      "val_norm_ent": NaN,
+      "ms_per_step": 845.0154489992201,
+      "peak_mem_mb": 8583.8916015625,
+      "tokens_seen": 98304000
+    },
+    {
+      "variant": "B1_dense",
+      "seed": 2,
+      "params_m": 63.5366,
+      "val_nll": 3.609459202736616,
+      "val_ppl": 36.9460670792248,
+      "val_bpt": 5.207348892079148,
+      "test_nll": 3.5010987520217896,
+      "test_ppl": 33.15185762522167,
+      "test_bpt": 5.051017807204374,
+      "best_val_nll": 3.5656472563743593,
+      "val_norm_ent": NaN,
+      "ms_per_step": 843.5031520002667,
+      "peak_mem_mb": 8584.6318359375,
       "tokens_seen": 98304000
     }
   ]
