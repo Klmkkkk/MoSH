@@ -151,9 +151,10 @@ python run_multimode_b2_ret_calib_v2.py
 - **Script:** `scripts/run_p2_subword_63m.py`
 - **Configuration:** 12-layer 63.5M-parameter GPT-2 BPE subword Transformer (`d_model=512`, `H=8`, `D_h=64`, `d_ff=2048`, RoPE, `seq_len=1024`, WikiText-103, 3,000 steps, 98.3M tokens/run, paired seeds 0–2, NVIDIA L4 BF16)
 - **Key Results (3-seed paired):**
+  - `B1_dense`: Val PPL 36.77 ± 0.40, Test PPL 33.04 ± 0.17, 844.9 ms/step
   - `B5_no_routing`: Val PPL 40.26 ± 0.10, Test PPL 36.23 ± 0.22
   - `B5_k8_unscaled`: Val PPL 40.81 ± 0.15, Test PPL 36.79 ± 0.11
-  - `B5_k8_scaled`: Val PPL 38.62 ± 0.24, Test PPL 34.72 ± 0.12 (-2.19 Val / -2.07 Test PPL vs. unscaled, p <= 0.0024; -1.65 Val / -1.51 Test PPL vs. static, p <= 0.0040, 3/3 seeds, +0.63% router params)
+  - `B5_k8_scaled`: Val PPL 38.62 ± 0.24, Test PPL 34.72 ± 0.12 (-2.19 Val / -2.07 Test PPL vs. unscaled, p <= 0.0024; -1.65 Val / -1.51 Test PPL vs. static, p <= 0.0040, 3/3 seeds, +0.63% router params); closes 47.1% Val / 47.3% Test of the sparse-vs-dense gap
 - **Result Files:**
   - `results/results_subword_63m.json`
   - `results/summary_subword_63m_variants.csv`
@@ -161,6 +162,22 @@ python run_multimode_b2_ret_calib_v2.py
 
 ```bash
 python scripts/run_p2_subword_63m.py --verify_all --seeds 0,1,2 --steps 3000 --out_dir results
+```
+
+### Suite 7: 16K `Longformer_ar` + $H$-Scaled Soft Gating 5-Seed Cross-Topology Transfer
+- **Script:** `scripts/run_longformer_16k_routed.py`
+- **Configuration:** `enwik8`, `n=16,384`, 5 paired seeds 0–4, NVIDIA L4 BF16
+- **Key Results (5-seed paired):**
+  - `Longformer_ar`: Val 1.6417 ± 0.0099 / Test 1.6201 ± 0.0106
+  - `Longformer_ar_k8_unscaled`: Val 1.6939 / Test 1.6862
+  - `Longformer_ar_k8_scaled`: Val 1.6274 ± 0.0096 / Test 1.6085 ± 0.0114 (-0.0665 Val p=0.00013 and -0.0777 Test p=9.8e-5 vs unscaled, 5/5 wins; -0.0144 Val p=0.0456, 5/5 wins and -0.0116 Test p=0.176, 4/5 wins vs static)
+- **Result Files:**
+  - `results/results_longformer_16k_routed.json`
+  - `results/summary_longformer_16k_variants.csv`
+  - `results/summary_longformer_16k_paired_stats.csv`
+
+```bash
+python scripts/run_longformer_16k_routed.py --verify_all && python scripts/run_longformer_16k_routed.py --seeds 0 1 2 3 4 --steps 3000 --out_dir results
 ```
 
 ## License
